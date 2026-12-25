@@ -1,0 +1,26 @@
+\begin{thebibliography}{1}
+
+\bibitem{P28}
+Janis Keuper and Margret Keuper.
+\newblock {Deepfakes: we need to re-think the concept of "real" images.}
+\newblock arXiv 2509.21864v2, 2026.
+
+\bibitem{P09}
+Utkarsh Ojha, Yuheng Li, and Yong~Jae Lee.
+\newblock {Towards Universal Fake Image Detectors that Generalize Across
+  Generative Models}.
+\newblock arXiv 2302.10174v2, 2024.
+
+\bibitem{P29}
+Nan Zhong, Yiran Xu, and Mian Zou.
+\newblock {Color Matters: Demosaicing-Guided Color Correlation Training for
+  Generalizable AI-Generated Image Detection}.
+\newblock arXiv 2601.22778v2, 2026.
+
+\bibitem{P20}
+Xinghui Zhou, Heng Huang, Ming Mao, and Weiming Zhang.
+\newblock {FutureBench: Benchmarking Temporal Generalization and Encoding
+  Sensitivity in AI-Generated Image Detection}.
+\newblock arXiv 2612.30021v1, 2026.
+
+\end{thebibliography}

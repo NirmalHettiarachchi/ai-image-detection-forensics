@@ -1,0 +1,38 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\title{Sensitivity of an AI-Image Detector to Software RAW Development: A Feasibility Study and Draft Protocol}
+\author{Author information to be added}
+\date{Draft, 25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+    This unfinished manuscript describes a feasibility pilot and a conditional design, not a completed evaluation. We investigate how scores from a frozen AI-image detector might change when the same photographic sensor RAW is developed with two demosaicing algorithms under otherwise fixed settings. A public-data search admitted no verified same-exposure camera-native JPEG and RAW pairs. A small workflow pilot rendered three previously verified RAW controls with AHD and VNG and obtained six continuous scores; it does not establish an operating point, population false-positive rate, or general detector performance. A final cohort with defensible capture groups and research rights has not yet been established. The proposed comparison concerns these software pipelines, not the effect of a camera-native JPEG.
+    \end{abstract}
+    \section{Introduction}
+    An image detector is applied to photographs after a chain of acquisition and rendering operations. Sensitivity to those operations matters when a genuine photograph might be classified as synthetic. Source and encoding differences have featured in prior evaluations \cite{P20,P28}. A within-capture comparison can hold scene and sensor exposure constant while varying one declared software rendering choice. It does not by itself establish generalization to other renderers, cameras, or deployment conditions.
+    \section{Related work and scope}
+    Keuper and Keuper compare fresh iPhone RAW and web cohorts, but acquisition conditions differ \cite{P28}. FutuReBench examines encoding sensitivity; its named RAW condition is a decoded JPEG saved as PNG rather than a sensor RAW \cite{P20}. Color Matters uses simulated CFA sampling on RGB to learn camera-pipeline color correlations \cite{P29}. The targeted review did not identify a direct paired AHD-versus-VNG score comparison for the frozen detector used here. This is a tentative gap, not a claim of priority or an exhaustive review. The separate RAW--RGB alignment lead remains to be checked before registration.
+    \section{Public-data feasibility}
+    A targeted search required evidence of a single shutter exposure, accessible original RAW and camera-native JPEG, and consistent metadata and visual content. None of the candidates examined met all requirements. The five Pentax candidates remain excluded: scene or filename agreement alone does not establish a pair. The consulted DPReview D200 comparison documents simultaneous RAW+JPEG capture, but both full-resolution originals for its examples were not located. The audit and exact links are recorded in the project inventory; this negative result is limited to the search conducted.
+
+    FloreView and VISION supply candidate JPEGs but share a laboratory; contributor and session independence remain unknown in the audit. Device folders are not independent photographers. The original 1,999-JPEG calibration plan therefore has not been demonstrated, and no 1\% threshold is selected from the pilot. MIT--Adobe FiveK is a further RAW lead: its official page describes 5,000 DNG photos from different photographers, but per-file capture grouping and licence mapping have not yet been verified for this study.\footnote{Sources: \url{https://lesc.dinfo.unifi.it/FloreView/}, \url{https://lesc.dinfo.unifi.it/VISION/}, and \url{https://data.csail.mit.edu/graphics/fivek/}. Accessed 25 December 2026.}
+    \section{Workflow pilot}
+    Three previously verified CC0 controls from raw.pixls.us were reused solely for workflow feasibility. The same genuine RAW was rendered with LibRaw AHD and VNG under otherwise fixed settings and scored by the existing UFD workflow \cite{P09}. In AHD-to-VNG order, the recorded continuous scores were 0.974621 and 0.942462 for pix2262, 0.000794 and 0.007234 for pix3618, and 0.618771 and 0.904077 for pix758. These values are rounded to six decimals from the project score manifest.
+
+    The three pairs are not verified independent photographers and are not a sample for population inference. Their differences demonstrate only that this workflow can produce distinct scores for these inputs. No false-positive rate, threshold, confidence interval, significance test, or synthetic-image recall is estimated. All pilot inputs, renders, and linked groups are excluded from the eventual final test. Source and rendered-pixel hashes, software details, and unrounded scores are retained in the pilot manifest.
+    \section{Conditional study design}
+    The proposed primary outcome is the within-capture VNG-minus-AHD continuous score difference. Eligible public originals must have documented research rights, verifiable digests, usable sensor data and sufficient provenance to construct conservative linked capture groups. Contributor, device, session and near-duplicate scene links should be combined before selection; unknown links are not evidence of independence. The cohort, source mixture, exclusions, rendering settings, detector weights, preprocessing, grouping and analysis must be frozen before final scoring.
+
+    The draft rendering specification uses camera white balance, no automatic white balance or brightness, full-size 8-bit sRGB, gamma parameters 2.4 and 12.92, clipped highlights, no median filtering and brightness 1. AHD versus VNG is the only intended demosaicing change; no JPEG recompression is part of the contrast. Decode failures and unsupported CFA formats will be recorded rather than silently substituted. Reproducibility requires frozen rawpy, LibRaw and detector versions and hashes; the protocol remains unlocked.
+
+    Report the number of files, captures and linked groups, paired scores, a scatter plot, and the distribution and median of differences. If a defensible sampling frame supports it, an equally weighted group mean may be estimated with a prespecified cluster bootstrap that resamples whole groups. With too few documented independent groups, report descriptive feasibility only; do not manufacture a population interval. A decision-based analysis requires a separate independent calibration set and a frozen threshold, neither of which is currently established.
+    \section{Status and limitations}
+    No final cohort has been locked or scored. The public search and literature review are incomplete, the protocol is not preregistered, and the pilot was not designed for inference. AHD and VNG may interact with camera and scene content, and decoder artifacts and finite precision can affect scores. Even a successful final contrast would describe the declared sample and software pipelines; it would not measure a camera-native JPEG effect or universal detector reliability. Synthetic benchmark recall and image redistribution rights require separate audits.
+    \section{Materials and provenance}
+    The local project retains the search decisions in \texttt{next\_milestone\_report.md}, the draft protocol in \texttt{protocol\_updated\_draft.md}, and the pilot scores in \texttt{public\_pilot/raw\_development\_scores.csv}. The D200 comparison is at \url{https://www.dpreview.com/reviews/0489651410/nikond200/}; the RAW controls came from \url{https://raw.pixls.us/}. Source-specific terms must be checked before any redistribution. These local artifacts are not yet a published reproducibility package.
+
+    \bibliographystyle{plain}
+    \bibliography{references}
+\end{document}
