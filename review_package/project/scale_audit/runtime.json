@@ -1,0 +1,9 @@
+{
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "system": "Windows-10-10.0.26300-SP0",
+  "torch": "2.9.0+cpu",
+  "torchvision": "0.24.0+cpu",
+  "threads": 2,
+  "score_sha256": "3d5df90aa0301b55fc685ac89a904f4f59ea23409287b19189efc6c00133b492",
+  "pairs_sha256": "afdab310d53dab8a59fd152d56dc4f6d973c48376d28fd69dc90d453be303818"
+}

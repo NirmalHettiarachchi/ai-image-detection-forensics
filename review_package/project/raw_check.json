@@ -1,0 +1,14 @@
+{
+  "fixture": "constructed mosaic only",
+  "libraw": [
+    0,
+    21,
+    4
+  ],
+  "shape": [
+    320,
+    384,
+    3
+  ],
+  "sha256": "8b08fa919bb89884d9c3a59d41f8a6040b612e04fa54acdd0633d13367e3b328"
+}

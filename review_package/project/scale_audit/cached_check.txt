@@ -1,0 +1,69 @@
+pilot archive, lock, paired scores and summaries verified
+Run folder tmp\scale_cgw1o0bc
+UFD a0100-AlexWed07-9691.dng
+UFD a0600-2004-07-29 21-13-02 CRW_3421.dng
+UFD pix804.nef
+UFD pix824.nef
+UFD pix924.nef
+UFD pix1341.nef
+UFD pix2161.nef
+UFD pix2996.nef
+UFD r001d260dt.NEF
+UFD r002fc3e2t.NEF
+UFD r00444b95t.NEF
+CNN a0100-AlexWed07-9691.dng
+CNN a0600-2004-07-29 21-13-02 CRW_3421.dng
+CNN pix804.nef
+CNN pix824.nef
+CNN pix924.nef
+CNN pix1341.nef
+CNN pix2161.nef
+CNN pix2996.nef
+CNN r001d260dt.NEF
+CNN r002fc3e2t.NEF
+CNN r00444b95t.NEF
+UFD z maximum difference from archive 0.0
+UFD s maximum difference from archive 0.0
+CNN z maximum difference from archive 0.0
+CNN s maximum difference from archive 0.0
+tmp/f2/env/Scripts/python : {'fixture': 'constructed mosaic only', 'libraw': (0, 21, 4), 'shape': (320, 384, 3), 
+'sha256': '8b08fa919bb89884d9c3a59d41f8a6040b612e04fa54acdd0633d13367e3b328'}
+At line:2 char:1
++ tmp/f2/env/Scripts/python scale_audit/run.py cached > tmp/scale_cache ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({'fixture': 'co...3d13367e3b328'}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+fixture.dng ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+fixture.dng ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+a0100-AlexWed07-9691.dng ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+a0100-AlexWed07-9691.dng ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+a0600-2004-07-29 21-13-02 CRW_3421.dng ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+a0600-2004-07-29 21-13-02 CRW_3421.dng ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix804.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix804.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix824.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix824.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix924.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix924.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix1341.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix1341.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix2161.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix2161.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix2996.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix2996.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+r001d260dt.NEF ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+r001d260dt.NEF ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+r002fc3e2t.NEF ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+r002fc3e2t.NEF ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+r00444b95t.NEF ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+r00444b95t.NEF ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+UFD all 11 1 -0.005986452102661133 1.1695804595947266 -0.001330256462097168 0.03466653823852539 0.0011949539184570312 3.8865017890930176 2.5787444230218886e-05 14334
+UFD within 1 1 0.0011949539184570312 0.0011949539184570312 1.0429357644170523e-07 1.0429357644170523e-07 0.0011949539184570312 0.0011949539184570312 2.5787444230218886e-05 14334
+UFD above 10 0 -0.04517066478729248 1.3090287148952484 -0.0013327333726920187 0.08037766814231873 0.005986452102661133 3.8865017890930176 2.1150663062394052e-05 22318
+CNN all 11 9 -0.1541290283203125 0.5156078338623047 -2.461632514581119e-13 1.9567801246012095e-07 0.09273529052734375 2.567258834838867 1.0320090983924661e-06 860601
+CNN within 7 7 0.09273529052734375 0.5156078338623047 5.084225485063598e-09 5.084225485063598e-09 0.09273529052734375 2.567258834838867 1.0320090983924661e-06 860601
+CNN above 4 2 -0.3202779293060303 0.846460223197937 -5.59665058972314e-05 0.013693665474420413 0.16456842422485352 2.437374882400036 4.337606173056262e-08 1706267
+Verified 44 predictions, both repeat scales and all 24 instrumented renders.
+Pilot, locked counts, saturation, precision and exploratory checks passed.
+Archive checks passed tmp\scale_cgw1o0bc

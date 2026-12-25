@@ -1,0 +1,65 @@
+{
+  "rawpy": "0.25.1",
+  "libraw": [
+    0,
+    21,
+    4
+  ],
+  "flags": {
+    "DNGLOSSYCODEC": true,
+    "DNGDEFLATECODEC": true,
+    "OPENMP": true,
+    "LCMS": true,
+    "REDCINECODEC": true,
+    "RAWSPEED": false,
+    "DEMOSAIC_PACK_GPL2": false,
+    "DEMOSAIC_PACK_GPL3": false,
+    "X3FTOOLS": true,
+    "6BY9RPI": true
+  },
+  "settings": {
+    "use_camera_wb": true,
+    "use_auto_wb": false,
+    "no_auto_bright": true,
+    "output_bps": 8,
+    "output_color": "ColorSpace.sRGB",
+    "gamma": [
+      2.4,
+      12.92
+    ],
+    "highlight_mode": "HighlightMode.Clip",
+    "median_filter_passes": 0,
+    "half_size": false,
+    "bright": 1.0,
+    "user_flip": null
+  },
+  "torch": "2.9.0+cpu",
+  "torchvision": "0.24.0+cpu",
+  "numpy": "2.2.6",
+  "pillow": "11.3.0",
+  "assets": {
+    "clip.pt": [
+      "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt",
+      "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+    ],
+    "head.pth": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/pretrained_weights/fc_weights.pth",
+      "477100745713bcc957beb2b40859536859b6483fd6301b3b9293151b194c7847"
+    ],
+    "model.py": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/models/clip/model.py",
+      "c071d011e92226f1ca0a6f7c5098d8d7d08eadc7d6db125a81b52fc234b1ec59"
+    ]
+  },
+  "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+  "hashes": {
+    "raw_sensitivity.py": "b51647c9e3f702be7873e67e4ddb1c3bc3c9a4adfaba094b21660819392f4fcf",
+    "raw_smoke.py": "ed909ccc00935da073c20fa69d679c949c7e4b476b9e7ff18ab5b0b42bcb771a",
+    "verify_ufd.py": "9902da9a9f6118c81fa80a8cb4bbd1420e5362caaf9a5e23de7b884a72519254",
+    "raw_feasibility_manifest.csv": "50485e6280d631124283c7c20a771e1b1887a585090578bdc8653baece7557a8",
+    "raw_paired_scores.csv": "b647d88b0f35050855f064f543883acf6c05603931b84d8ada3e05b24ed9c71e",
+    "F:\\Detecting AI-generated images without falsely flagging real photos\\tmp\\optional\\rawpy\\raw_r.dll": "9741ded60922afcf33289d9a533fa4af9790e3df57ee578542bb2d3461fa19fe",
+    "F:\\Detecting AI-generated images without falsely flagging real photos\\tmp\\optional\\rawpy\\vcomp140.dll": "55aba23cdcd6484fbb06f4155b8ca75adfce7a881f10afd0c49457165e677164",
+    "F:\\Detecting AI-generated images without falsely flagging real photos\\tmp\\optional\\rawpy\\_rawpy.cp311-win_amd64.pyd": "779d16325d4d75e1f0703bd21860a52666f0714c0fc9f277e7299944d0cc48af"
+  }
+}

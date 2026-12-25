@@ -1,0 +1,4 @@
+pilot archive, lock, paired scores and summaries verified
+Verified 44 predictions, both repeat scales and all 24 instrumented renders.
+Pilot, locked counts, saturation, precision and exploratory checks passed.
+Archive checks passed tmp\scale_1bspuxms

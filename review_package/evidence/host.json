@@ -1,0 +1,15 @@
+{
+    "os":  "Microsoft Windows 11 Home Single Language",
+    "build":  "10.0.26300",
+    "arch":  "64-bit",
+    "cpu":  "11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz",
+    "cores":  4,
+    "logical":  8,
+    "python":  "Python 3.11.0",
+    "runtime":  "AMD64 CPython",
+    "DLL":  "9741DED60922AFCF33289D9A533FA4AF9790E3DF57EE578542BB2D3461FA19FE",
+    "pip_check":  "No broken requirements found.",
+    "host":  "original machine, fresh venv",
+    "study_cache":  "empty until official public command",
+    "second_host":  "unavailable"
+}

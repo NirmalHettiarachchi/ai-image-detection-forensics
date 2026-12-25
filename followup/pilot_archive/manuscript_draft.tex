@@ -1,0 +1,81 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs}
+\usepackage[hidelinks]{hyperref}
+\input{raw_stats}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\raggedbottom
+\begin{document}
+{\small MEDIA FORENSICS \hfill Descriptive feasibility study \quad 25 December 2026}
+\par\hrule
+\vspace{1em}
+{\LARGE\bfseries How RAW demosaicing changes scores from\\[3pt] UniversalFakeDetect\par}
+\vspace{.6em}
+\textbf{Abstract.}
+We developed \pairs{} public photographic RAW files twice, changing the LibRaw demosaicing setting from AHD to VNG. With the detector fixed, \increases{} scores increased and \decreases{} decreased. The median signed change was $\meddelta$ on a zero-to-one scale. Repeated runs reproduced each arm. Incomplete capture histories prevent a population estimate. The comparison measures sensitivity to software development in this collection.
+
+\section{Question and precedent}
+A photograph can yield different pixel arrays before a detector ever sees it. A Bayer sensor records one colour sample per site. Demosaicing estimates the missing channels. Does changing that step alone change the score assigned to the same source file?
+
+We examine the linear probe on frozen visual features studied by Ojha et al.~\cite[pp.~4--7]{P09}. We keep the released model fixed. Zhong et al.~\cite[Fig.~2]{P29} simulate colour filter array sampling on colour images to train a predictor of missing channels. Wu et al.~\cite[Sec.~3.1 and supplementary Table~7]{wu} use varied processing to learn RAW--RGB alignment. Their list of 13 demosaicing choices already includes both AHD and VNG. Our contribution is a narrower measurement. We hold the parent mosaic and remaining settings fixed and report each signed score change for a separate detector.
+
+\section{Which photographs entered the comparison?}
+We selected individual files before scoring. From MIT--Adobe FiveK~\cite{five}, we took the first three catalogue entries under each of two research licences. The lists matched 2,690 Adobe and 2,310 Adobe/MIT identifiers without overlap. We used the distributed DNGs. The five retouchers supply no count of capture photographers. We added three individually licensed CC0 Nikon samples from raw.pixls.us and the NEF example in the RAISE guide~\cite{raise}. The earlier workflow pilot is excluded.
+
+The sources support photographic provenance to different degrees. FiveK supplies DNG containers, RAISE documents camera originals, and the community samples rely on contributor descriptions, sensor data and metadata. We cannot independently authenticate each scene or its history. We use these records as development controls only.
+\newpage
+\section{Controls and analysis}
+\textbf{Grouping.} We compared original SHA-256 hashes and screened 64-bit difference hashes against earlier pilot files and within the new intake. The smallest distance was 17 bits, above our six-bit review cutoff. A visual check of both render thumbnails per file found matching content and framing. These checks can miss related captures. Two FiveK records (a0006 and a0007) share a camera serial tag. A different pair shares a camera model with incomplete serial information. We kept potential links together. The RAISE collection describes four photographers and three cameras, but the guide example lacks a verified photographer assignment. No source supplied complete contributor, physical camera, session and scene linkage for this sample.
+
+We therefore quarantined all records for development. There are zero defensible independent sampling blocks. Each file contributes one descriptive difference. We report neither a population interval nor a test of significance.
+
+\textbf{Rendering.} All \pairs{} files decoded as three-colour Bayer mosaics with positive as-shot white balance coefficients. We ran rawpy 0.25.1 with LibRaw 0.21.4 at full size. We kept camera white balance, metadata orientation, brightness 1, highlight clipping, sRGB output, gamma parameters (2.4, 12.92), zero median passes and eight bits per channel. Automatic brightness and automatic white balance were off. The detector received decoded RGB arrays directly.
+
+Both settings passed the wrapper support check. For this mosaic type, the tagged LibRaw source selects AHD at quality 3 and VNG at quality 1 under the default callback path.\footnote{LibRaw 0.21.4, \texttt{src/postprocessing/dcraw\_process.cpp}, lines 74--77 and 146--180.} The output dimensions agreed within every pair. Repeated renders matched byte for byte within each arm, and all AHD renders matched the existing reference function. Every pair differed in pixel values. Native dispatch was not traced, so the contrast is between requested settings in this build.
+
+\textbf{Scoring.} We used the same $224\times224$ centre crop without resizing, CLIP normalization, ViT-L/14 features and released linear head for both arms. Model and head checksums were verified. We define
+\[
+ d_i = s(\mathrm{VNG}_i)-s(\mathrm{AHD}_i),
+\]
+where $s$ is the sigmoid of the probe output. A positive difference means a higher synthetic-image score. The score has no assumed probability calibration. We checked the input tensor hashes and repeated CPU inference on each tensor. No threshold was applied.
+\newpage
+\section{Paired observations}
+All \pairs{} pairs yielded two distinct detector inputs and complete scores. Within each arm both inference passes agreed exactly. The signed differences ranged from $\lowdelta$ to $\highdelta$. The median absolute change was $\absdelta$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+File ID & Scene & AHD & VNG & $d_i$\\
+\midrule
+\csname @@input\endcsname raw_table.tex
+\bottomrule
+\end{tabular}
+\end{center}
+{\small\textbf{Table 1.} Catalogue prefixes identify FiveK (a), raw.pixls.us (pix) and RAISE (r). Differences use full precision before rounding.}
+
+\begin{center}
+\includegraphics[width=.59\linewidth]{raw_scatter.pdf}
+\end{center}
+{\small\textbf{Figure 1.} Each point represents a single RAW file. Points above the dashed equality line have higher VNG scores. Nearby points can overlap.}
+
+\newpage
+\section{Interpretation and limits}
+
+\textbf{Source sensitivity.} Removing FiveK changed the median from $\meddelta$ to $-0.115633$. Removing either raw.pixls.us or RAISE gave $0.076828$. Omitting a0006 or a0007, the two records with a shared serial tag, gave $0.011328$ and $0.076828$, respectively. These exploratory omissions show why even the direction of the pooled median deserves caution.
+
+\textbf{What changed?} The same sensor samples led to different detector inputs and scores when we changed one software option. We did not localize which image structures drove the change. The fixed centre crop may capture very different types of detail across photographs. Interactions with colour transformation, clipping and quantization remain part of the measured response.
+
+\textbf{Coverage.} The convenience sample spans eight camera model strings and three distribution sources. File counts cannot establish independent operators. No weighting scheme can recover the missing links from these data. A future study should first establish a sampling frame with contributor and camera identifiers, session boundaries and repeated-scene links. It can then reserve disjoint blocks for evaluation.
+
+We have no direct comparison to native camera JPEGs, no synthetic test set and no calibration or error-rate estimate. The experiment cannot identify a generator, establish whether a depicted event occurred or measure general detector accuracy.
+
+\textbf{Reproduction.} The accompanying \texttt{raw\_reproduction.md} gives commands and source restrictions. The manifest links each parent digest to both RGB hashes. The paired score file records input hashes and repeat scores. The analysis regenerates the table, plot and summaries. We distribute no photographs.
+\begingroup
+\small
+\bibliographystyle{plain}
+\bibliography{references,raw_references}
+\endgroup
+\end{document}

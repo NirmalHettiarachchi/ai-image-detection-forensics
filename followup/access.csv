@@ -1,0 +1,6 @@
+url,status,type,prefix_bytes,magic,prefix_sha256
+https://zenodo.org/records/10066460/files/synthbuster.zip,206,"application/octet-stream, application/octet-stream",1024,504b030414000000,ad823b59e6a4e21545ccda2254f8c2ddb429560d1297c68e0e207b3810cc7c3e
+https://drive.google.com/drive/folders/1jGt10bwTbhEZuGXLyvrCuxOI0cBqQ1FS?usp=sharing,200,text/html; charset=utf-8,1024,3c21444f43545950,7853720a12690f56cd2e0281a7fd1662938cf2d81c96519a71165a1809f07f27
+https://huggingface.co/datasets/zr-zhang/MLLM-Generated-Image-Detection-Dataset/resolve/651a325f0ece2744c21d6c68280d2aaac227177b/images/GPT Image 2/Hybrid Images/0001.png,206,image/png,1024,89504e470d0a1a0a,e97ff13a20519da49e41d32cd36b6ad3a69e69e2cb5df8ab774a25b9865b6fd0
+https://huggingface.co/datasets/zr-zhang/MLLM-Generated-Image-Detection-Dataset/resolve/651a325f0ece2744c21d6c68280d2aaac227177b/images/Nano Banana 2/Hybrid Images/0001.png,206,image/png,1024,89504e470d0a1a0a,f39d07df538d150436ab63d224fbf72264c69ad55afdd1252b68a32907421def
+https://huggingface.co/datasets/zr-zhang/MLLM-Generated-Image-Detection-Dataset/resolve/651a325f0ece2744c21d6c68280d2aaac227177b/images/Real/Hybrid Images/0001.png,206,image/png,1024,89504e470d0a1a0a,b90a82486e6a26b0b6ee8fc9d2f1dc2311ced9c04b5d6852393ab136cf68cb17

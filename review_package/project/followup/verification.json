@@ -1,0 +1,35 @@
+{
+  "torch": "2.9.0+cpu",
+  "torchvision": "0.24.0+cpu",
+  "fixture": "seed121",
+  "torchvision_score": 4.523274765233509e-05,
+  "upstream": 4.523274765233509e-05,
+  "cnn": {
+    "cnn.pth": [
+      "https://dl.dropboxusercontent.com/s/2g2jagq2jn1fd0i/blur_jpg_prob0.5.pth",
+      "3533f3e58a3b82215f21197f2faf4e99b911ec42a4a6e2d7823e04d5f3fd245a"
+    ],
+    "resnet.py": [
+      "https://raw.githubusercontent.com/PeterWang512/CNNDetection/ea0b5622365e3a9cd31d1b54b6b5971131a839ab/networks/resnet.py",
+      "987a2ea7f70f80bd60fbf46d5e610fb89df91cbaa35fc887e65243e205eb8e58"
+    ],
+    "demo.py": [
+      "https://raw.githubusercontent.com/PeterWang512/CNNDetection/ea0b5622365e3a9cd31d1b54b6b5971131a839ab/demo.py",
+      "ae5aa6d4e6eb5490a31d9f2f50d5211c9be1f13392b264dc9189636b7565a1b4"
+    ]
+  },
+  "ufd": {
+    "clip.pt": [
+      "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt",
+      "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+    ],
+    "head.pth": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/pretrained_weights/fc_weights.pth",
+      "477100745713bcc957beb2b40859536859b6483fd6301b3b9293151b194c7847"
+    ],
+    "model.py": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/models/clip/model.py",
+      "c071d011e92226f1ca0a6f7c5098d8d7d08eadc7d6db125a81b52fc234b1ec59"
+    ]
+  }
+}

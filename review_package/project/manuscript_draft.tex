@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx,booktabs}
+\usepackage[hidelinks]{hyperref}
+\input{raw_stats}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\raggedbottom
+\begin{document}
+{\small MEDIA FORENSICS \hfill Finite corpus study \quad 25 December 2026}
+\par\hrule
+\vspace{1em}
+{\LARGE\bfseries Do two image detectors respond in the same direction to RAW demosaicing?\par}
+\vspace{.6em}
+\textbf{Abstract.} We compared two requested LibRaw settings on 11 public photographic RAW files. Each detector saw the same centre pixels for each render. Both detectors changed numerically on every file. With the frozen tolerance of $10^{-6}$ sigmoid units, one file moved in the same direction, three moved in opposite directions and seven had at least one near-zero change. Counting every nonzero change instead produced seven agreements. The directional result depends on score resolution and the files selected.
+
+\section{Question and related work}
+A Bayer sensor samples one colour at each site. Demosaicing estimates the missing channels. Changing that step can alter the RGB image even when the sensor data, framing and exposure stay fixed. We ask whether two frozen detectors move together on each photograph when a developer requests VNG instead of AHD.
+
+Wu et al.~\cite[Sec.~3.1, Table~5 and supplementary Table~7]{wu} already include both choices among 13 demosaicing options for learning RAW--RGB alignment. Their ablation compares families of processing operations. Zhong et al.~\cite[Fig.~2]{P29} simulate colour sampling for a missing-channel prediction task. Grommelt et al.~\cite[Table~3]{P11} study JPEG robustness. FutureBench~\cite[Sec.~3.6 and Fig.~6]{P20} applies common JPEG profiles to both labels. We isolate one software setting before encoding, match the crop across architectures and measure joint direction on each original mosaic.
+
+\section{Development evidence}
+The separate ten-file pilot used UniversalFakeDetect alone. Six changes were positive and four negative. The signed median was $+0.044078$ and the median absolute change was $0.154007$. Removing FiveK reversed the signed median. That result motivated the source omissions below. We kept all ten files out of the follow-up, screened earlier pilot records and froze the new analysis before scoring. We did not pool the two studies.
+\newpage
+\section{Finite corpus and frozen procedure}
+\textbf{Selection.} We screened six individually licensed MIT--Adobe FiveK DNGs~\cite{five}, six CC0 Nikon examples from raw.pixls.us and three D7000 NEFs listed in the RAISE guide~\cite{raise}. The deterministic list used catalogue numbers, registry IDs and guide rows. All 15 passed technical review. Three FiveK serial tags matched a pilot camera and a fourth file had unresolved D70 overlap. We excluded all four. There were no missing scores among the 11 retained files.
+
+We checked SHA-256, compared 64-bit difference hashes against prior records and earlier candidates, and reviewed paired thumbnails. No distance met the six-bit review criterion. Related scenes can escape detection. All three RAISE files share a serial tag. Operator, session and scene identifiers remain incomplete, and community submissions have limited provenance. We describe only the selected files. We have no verified count of independent capture blocks.
+
+\textbf{Development.} We checked three-colour Bayer patterns and positive camera white balance. We used rawpy 0.25.1 with LibRaw 0.21.4, camera white balance and orientation, full size, brightness 1, automatic brightness off, highlight clipping, gamma $(2.4,12.92)$, zero median passes and eight-bit sRGB. The wrapper accepted quality 3 (AHD) and 1 (VNG). The tagged dispatch code supports these paths for Bayer inputs.\footnote{LibRaw 0.21.4, \texttt{src/postprocessing/dcraw\_process.cpp}, lines 74--77 and 146--180.} We did not trace native calls. Our treatment is the requested setting.
+
+\textbf{Detector inputs.} Each $224\times224$ centre crop survived a lossless PNG round trip byte for byte. We used the released UniversalFakeDetect (UFD) ViT-L/14 visual encoder and linear probe with CLIP normalization~\cite{P09}. CNNDetection (CNN) used the released ResNet-50 with the 0.5 blur/JPEG checkpoint, the authors' crop option and ImageNet normalization~\cite{wangcnn}. Neither path resized the image. A seeded fixture reproduced the upstream CNN network score. Both detectors returned sigmoid scores increasing toward synthetic. Repeated CPU evaluations agreed within each arm.
+
+\textbf{Primary comparison.} For each detector separately, $d=s_{\rm VNG}-s_{\rm AHD}$. We count agreement if both changes exceed $10^{-6}$ in magnitude and have the same sign. We count a tie if either fails that magnitude rule. The denominator includes ties. This numerical tolerance carries no forensic decision meaning. Every file has one vote. We report no population interval.
+\newpage
+\section{Results}
+\begin{center}
+\includegraphics[width=.97\linewidth]{followup/paired.pdf}
+\end{center}
+{\small\textbf{Figure 1.} Scores for each file, grouped by FiveK, raw.pixls.us and RAISE. CNN uses a logarithmic axis to reveal scores close to zero. Distances across panels are incomparable. Overlapping symbols indicate small changes.}
+
+\begin{center}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{UFD medians} & \multicolumn{2}{c}{CNN medians} & \multicolumn{3}{c}{Direction counts}\\
+Subset & $n$ & $d$ & $|d|$ & $d$ & $|d|$ & Same & Opposite & Tie\\
+\midrule
+\csname @@input\endcsname followup/table.tex
+\bottomrule
+\end{tabular}}
+\end{center}
+{\small\textbf{Table 1.} Signed and absolute changes are summarized on each detector's own sigmoid scale. The label pixls denotes raw.pixls.us. The last three rows omit one source at a time.}
+
+UFD exceeded the tolerance on 10 files and CNN on four. Only pix824 decreased on both. The two RAISE files with opposite changes had CNN shifts of $-0.41562$ and $+0.02729$. Neither FiveK file exceeded the tolerance on CNN. Omitting raw.pixls.us reversed the UFD median sign.
+
+\textbf{Exploratory check.} Counting every nonzero difference gave seven agreements and four oppositions. At $10^{-4}$, only two pairs cleared the tolerance on both detectors, and both moved oppositely. Many CNN sigmoid scores sit close to zero. A small change on that scale does not establish stability of internal features.
+\newpage
+\section{Interpretation and boundaries}
+The score response recurred numerically across the three sources. Directional agreement above the specified tolerance occurred once. This contrast is sensitive to the tie rule and to corpus composition. The two largest absolute CNN changes involved one physical-device proxy. With only three photographs from that camera we cannot separate a device effect from scene content.
+
+A fixed crop controls spatial support between detectors but samples little of each photograph. Quantization, colour conversion and clipping can interact with interpolation. We cannot attribute the response to a particular learned feature. The comparison supplies no evidence about native JPEG rendering, generator attribution or the factual truth of a scene.
+
+\textbf{Separate detection benchmark.} We verified access to selected public synthetic file prefixes. The audit lacked a disjoint, documented genuine calibration and evaluation frame and complete modern generator version evidence. No synthetic image was scored. There is no operating threshold, false-positive rate, recall or accuracy estimate.
+
+\textbf{Reproduction.} The accompanying follow-up directory includes the dated local lock, original-file and crop hashes, exclusions, repeat scores, source audit and reproduction commands. The lock records local ordering and has no independent timestamp certification. The original pilot is archived separately. Source licences govern image access. No photographs are redistributed.
+\begingroup
+\small
+\bibliographystyle{plain}
+\bibliography{references,raw_references,followup/cnn}
+\endgroup
+\end{document}

@@ -1,0 +1,5 @@
+pilot archive, lock, paired scores and summaries verified
+Pilot, locked counts, saturation, precision and exploratory checks passed.
+Archive: 15 candidates, 11 included, 44 predictions checked in both passes, 24 native render records.
+CNN pix1341 -21.604244232177734 -24.1715030670166 -2.567258834838867 -3.825756378361689e-10
+Frozen directions {'subset': 'all', 'n': 11, 'UFD_median': -0.001330256462097168, 'UFD_abs': 0.03466653823852539, 'CNN_median': -2.461632514581119e-13, 'CNN_abs': 1.9567801246012095e-07, 'both_up': 0, 'both_down': 1, 'opposite': 3, 'tie': 7, 'agree': 0.09090909090909091}

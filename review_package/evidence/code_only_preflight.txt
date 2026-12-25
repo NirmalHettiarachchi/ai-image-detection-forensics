@@ -1,0 +1,2 @@
+    assert sha(name)==digest,name
+FileNotFoundError: [Errno 2] No such file or directory: 'followup\\pilot_archive\\manuscript_draft.pdf'
