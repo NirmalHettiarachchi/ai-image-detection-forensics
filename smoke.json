@@ -1,0 +1,156 @@
+{
+  "scope": "constructed controls only, no empirical estimates",
+  "toy": {
+    "n": 6,
+    "clusters": 3,
+    "both": 1,
+    "raw_only": 1,
+    "native_only": 2,
+    "neither": 2,
+    "raw_fpr": 0.3333333333333333,
+    "native_fpr": 0.5,
+    "delta": 0.16666666666666666,
+    "discordance": 0.5,
+    "ci_raw_native_delta": [
+      [
+        0.0,
+        0.0,
+        -0.5
+      ],
+      [
+        1.0,
+        1.0,
+        1.0
+      ]
+    ],
+    "degenerate": [
+      false,
+      false,
+      false
+    ]
+  },
+  "alerts": [
+    [
+      0,
+      1,
+      [
+        "sha256",
+        "near"
+      ]
+    ],
+    [
+      0,
+      2,
+      [
+        "scene",
+        "near"
+      ]
+    ],
+    [
+      1,
+      2,
+      [
+        "near"
+      ]
+    ]
+  ],
+  "baselines": [
+    {
+      "sha256": "1eeb668f6dc54b32383794b99b7f6b3f589f5d86061749a66d102dbb1666208d",
+      "dhash": "45a528199a28958b",
+      "file_score": -3.007421875,
+      "format": "PNG",
+      "size": [
+        320,
+        256
+      ],
+      "pixel": -79.67938225180478
+    },
+    {
+      "sha256": "c04572981e1819b2333dda8135ceebb79b82a1e9f13288e115f68b9c0f4ea6b3",
+      "dhash": "05a52c199a28958b",
+      "file_score": -0.9028564453125,
+      "format": "JPEG",
+      "size": [
+        320,
+        256
+      ],
+      "pixel": -80.19885780932655
+    }
+  ],
+  "scenarios": [
+    {
+      "q": 0.02,
+      "rho": 0,
+      "m": 5,
+      "independent": 1562,
+      "clusters": 313,
+      "pairs": 1565
+    },
+    {
+      "q": 0.02,
+      "rho": 0.1,
+      "m": 5,
+      "independent": 1562,
+      "clusters": 438,
+      "pairs": 2190
+    },
+    {
+      "q": 0.02,
+      "rho": 0.3,
+      "m": 5,
+      "independent": 1562,
+      "clusters": 688,
+      "pairs": 3440
+    },
+    {
+      "q": 0.04,
+      "rho": 0,
+      "m": 5,
+      "independent": 3132,
+      "clusters": 627,
+      "pairs": 3135
+    },
+    {
+      "q": 0.04,
+      "rho": 0.1,
+      "m": 5,
+      "independent": 3132,
+      "clusters": 877,
+      "pairs": 4385
+    },
+    {
+      "q": 0.04,
+      "rho": 0.3,
+      "m": 5,
+      "independent": 3132,
+      "clusters": 1379,
+      "pairs": 6895
+    },
+    {
+      "q": 0.08,
+      "rho": 0,
+      "m": 5,
+      "independent": 6272,
+      "clusters": 1255,
+      "pairs": 6275
+    },
+    {
+      "q": 0.08,
+      "rho": 0.1,
+      "m": 5,
+      "independent": 6272,
+      "clusters": 1757,
+      "pairs": 8785
+    },
+    {
+      "q": 0.08,
+      "rho": 0.3,
+      "m": 5,
+      "independent": 6272,
+      "clusters": 2760,
+      "pairs": 13800
+    }
+  ],
+  "seconds": 0.12796079996041954
+}

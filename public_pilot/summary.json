@@ -1,0 +1,352 @@
+{
+  "pair_proxies": {
+    "bytes": {
+      "n": 5,
+      "minimum": 83793051.0,
+      "median": 91266186.0,
+      "maximum": 99255956.0,
+      "sum": 461145174.0
+    },
+    "download_s": {
+      "n": 5,
+      "minimum": 14.654519799980335,
+      "median": 16.637328200042248,
+      "maximum": 19.30954789998941,
+      "sum": 85.34873980015982
+    },
+    "decode_s": {
+      "n": 5,
+      "minimum": 3.937731400015764,
+      "median": 3.9864561998983845,
+      "maximum": 4.552745299995877,
+      "sum": 20.68062340002507
+    }
+  },
+  "admitted_pairs": 0,
+  "calibration_shortfall": 1999,
+  "bytes_originals": 624519248,
+  "repeat_abs_score_difference": {
+    "n": 16,
+    "minimum": 0.0,
+    "median": 0.0,
+    "maximum": 0.0,
+    "sum": 0.0
+  },
+  "FloreView": {
+    "bytes": {
+      "n": 7,
+      "minimum": 695953.0,
+      "median": 2375253.0,
+      "maximum": 8973089.0,
+      "sum": 21792556.0
+    },
+    "download_s": {
+      "n": 7,
+      "minimum": 22.077520800055936,
+      "median": 72.69342829997186,
+      "maximum": 274.093802300049,
+      "sum": 666.9289900001604
+    },
+    "score": {
+      "n": 7,
+      "minimum": 6.5641261244309135e-06,
+      "median": 0.02716456726193428,
+      "maximum": 0.9993851184844971,
+      "sum": 1.5647558127720913
+    },
+    "decode_s": {
+      "n": 7,
+      "minimum": 0.038473299937322736,
+      "median": 0.15779760002624243,
+      "maximum": 0.24822710000444204,
+      "sum": 1.0068674999056384
+    },
+    "inference_s": {
+      "n": 7,
+      "minimum": 1.813057699939236,
+      "median": 1.9745558000868186,
+      "maximum": 2.3455747000407428,
+      "sum": 14.187675600056536
+    },
+    "total_s": {
+      "n": 7,
+      "minimum": 1.8528258999576792,
+      "median": 2.131142699974589,
+      "maximum": 3.233046200009994,
+      "sum": 15.867714999942109
+    },
+    "unique_device_labels": 7,
+    "date_proxies": 2,
+    "model_strings": 7,
+    "missing": {
+      "Model": [],
+      "DateTimeOriginal": [],
+      "ExposureTime": [],
+      "FNumber": [
+        "flD09"
+      ],
+      "ISOSpeedRatings": [],
+      "WhiteBalance": [],
+      "Orientation": [
+        "flD15"
+      ],
+      "ColorSpace": []
+    },
+    "orientation": {
+      "0": 2,
+      "Horizontal (normal)": 4,
+      "unknown": 1
+    },
+    "icc": {
+      "absent": 7
+    },
+    "color": {
+      "sRGB": 7
+    }
+  },
+  "VISION": {
+    "bytes": {
+      "n": 35,
+      "minimum": 339954.0,
+      "median": 2795806.0,
+      "maximum": 8229466.0,
+      "sum": 114031100.0
+    },
+    "download_s": {
+      "n": 35,
+      "minimum": 10.62701699999161,
+      "median": 85.63410560006741,
+      "maximum": 251.54410189995542,
+      "sum": 3487.293047800311
+    },
+    "score": {
+      "n": 35,
+      "minimum": 0.0006361472187563777,
+      "median": 0.1310114711523056,
+      "maximum": 0.997789740562439,
+      "sum": 11.352377909584902
+    },
+    "decode_s": {
+      "n": 35,
+      "minimum": 0.027544300071895123,
+      "median": 0.10800180002115667,
+      "maximum": 0.3381968999747187,
+      "sum": 4.651997300446965
+    },
+    "inference_s": {
+      "n": 35,
+      "minimum": 1.557842200039886,
+      "median": 1.8406500000273809,
+      "maximum": 2.8910604999400675,
+      "sum": 68.03076379967388
+    },
+    "total_s": {
+      "n": 35,
+      "minimum": 1.6258411000017077,
+      "median": 1.9867117999820039,
+      "maximum": 3.0451820999151096,
+      "sum": 72.77373390027788
+    },
+    "unique_device_labels": 35,
+    "date_proxies": 26,
+    "model_strings": 30,
+    "missing": {
+      "Model": [],
+      "DateTimeOriginal": [],
+      "ExposureTime": [],
+      "FNumber": [
+        "vlD21",
+        "vlD23"
+      ],
+      "ISOSpeedRatings": [],
+      "WhiteBalance": [
+        "vlD21",
+        "vlD23"
+      ],
+      "Orientation": [
+        "vlD21",
+        "vlD23",
+        "vlD24",
+        "vlD25",
+        "vlD32"
+      ],
+      "ColorSpace": []
+    },
+    "orientation": {
+      "Rotated 90 CW": 3,
+      "Rotated 180": 4,
+      "Horizontal (normal)": 22,
+      "0": 1,
+      "unknown": 5
+    },
+    "icc": {
+      "absent": 35
+    },
+    "color": {
+      "sRGB": 35
+    }
+  },
+  "native": {
+    "bytes": {
+      "n": 42,
+      "minimum": 339954.0,
+      "median": 2682635.0,
+      "maximum": 8973089.0,
+      "sum": 135823656.0
+    },
+    "download_s": {
+      "n": 42,
+      "minimum": 10.62701699999161,
+      "median": 82.13975120004034,
+      "maximum": 274.093802300049,
+      "sum": 4154.222037800471
+    },
+    "score": {
+      "n": 42,
+      "minimum": 6.5641261244309135e-06,
+      "median": 0.1098877340555191,
+      "maximum": 0.9993851184844971,
+      "sum": 12.917133722356994
+    },
+    "decode_s": {
+      "n": 42,
+      "minimum": 0.027544300071895123,
+      "median": 0.10896849998971447,
+      "maximum": 0.3381968999747187,
+      "sum": 5.658864800352603
+    },
+    "inference_s": {
+      "n": 42,
+      "minimum": 1.557842200039886,
+      "median": 1.910981900000479,
+      "maximum": 2.8910604999400675,
+      "sum": 82.21843939973041
+    },
+    "total_s": {
+      "n": 42,
+      "minimum": 1.6258411000017077,
+      "median": 2.0314254500553943,
+      "maximum": 3.233046200009994,
+      "sum": 88.64144890021998
+    },
+    "unique_device_labels": 42,
+    "date_proxies": 28,
+    "model_strings": 36,
+    "missing": {
+      "Model": [],
+      "DateTimeOriginal": [],
+      "ExposureTime": [],
+      "FNumber": [
+        "flD09",
+        "vlD21",
+        "vlD23"
+      ],
+      "ISOSpeedRatings": [],
+      "WhiteBalance": [
+        "vlD21",
+        "vlD23"
+      ],
+      "Orientation": [
+        "flD15",
+        "vlD21",
+        "vlD23",
+        "vlD24",
+        "vlD25",
+        "vlD32"
+      ],
+      "ColorSpace": []
+    },
+    "orientation": {
+      "0": 3,
+      "Horizontal (normal)": 26,
+      "unknown": 6,
+      "Rotated 90 CW": 3,
+      "Rotated 180": 4
+    },
+    "icc": {
+      "absent": 42
+    },
+    "color": {
+      "sRGB": 42
+    },
+    "files_with_no_confirmed_photographer_id": 42
+  },
+  "decoder": {
+    "bytes": {
+      "n": 3,
+      "minimum": 5844273.0,
+      "median": 10586467.0,
+      "maximum": 11119678.0,
+      "sum": 27550418.0
+    },
+    "download_s": {
+      "n": 3,
+      "minimum": 2.710634700022638,
+      "median": 3.674792499979958,
+      "maximum": 6.672540899948217,
+      "sum": 13.057968099950813
+    },
+    "score": {
+      "n": 3,
+      "minimum": 0.0007936530746519566,
+      "median": 0.6187713742256165,
+      "maximum": 0.9746211171150208,
+      "sum": 1.5941861444152892
+    },
+    "decode_s": {
+      "n": 3,
+      "minimum": 0.7044864000054076,
+      "median": 0.8461243999190629,
+      "maximum": 1.0402854999992996,
+      "sum": 2.59089629992377
+    },
+    "inference_s": {
+      "n": 3,
+      "minimum": 1.795243899920024,
+      "median": 1.8763635999057442,
+      "maximum": 1.9709293000632897,
+      "sum": 5.642536799889058
+    },
+    "total_s": {
+      "n": 3,
+      "minimum": 2.6777886999771,
+      "median": 2.727324399864301,
+      "maximum": 2.8375477999215946,
+      "sum": 8.242660899762996
+    },
+    "unique_device_labels": 1,
+    "date_proxies": 3,
+    "model_strings": 3,
+    "missing": {
+      "Model": [],
+      "DateTimeOriginal": [],
+      "ExposureTime": [],
+      "FNumber": [],
+      "ISOSpeedRatings": [],
+      "WhiteBalance": [],
+      "Orientation": [],
+      "ColorSpace": [
+        "pix2262",
+        "pix3618"
+      ]
+    },
+    "orientation": {
+      "Horizontal (normal)": 3
+    },
+    "icc": {
+      "developed sRGB parameters": 3
+    },
+    "color": {
+      "unknown": 2,
+      "sRGB": 1
+    }
+  },
+  "technical_proxy_seconds": 7.808419999899343,
+  "disk_per_100_proxy_MB": 9126.6186,
+  "fl_remaining_optimistic_ceiling": 29,
+  "vl_remaining_optimistic_ceiling": 0,
+  "download_response_counts": {
+    "429": 16,
+    "200": 56
+  }
+}

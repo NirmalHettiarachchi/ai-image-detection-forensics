@@ -1,0 +1,31 @@
+{
+  "load_seconds": 13.577453500009142,
+  "torch": "2.9.0+cpu",
+  "threads": 2,
+  "torchvision": "0.24.0+cpu",
+  "pillow": "11.3.0",
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "rawpy": "0.25.1",
+  "libraw": [
+    0,
+    21,
+    4
+  ],
+  "numpy": "2.2.6",
+  "weights": {
+    "clip.pt": [
+      "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt",
+      "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+    ],
+    "head.pth": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/pretrained_weights/fc_weights.pth",
+      "477100745713bcc957beb2b40859536859b6483fd6301b3b9293151b194c7847"
+    ],
+    "model.py": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/models/clip/model.py",
+      "c071d011e92226f1ca0a6f7c5098d8d7d08eadc7d6db125a81b52fc234b1ec59"
+    ]
+  },
+  "device": "cpu float32"
+}

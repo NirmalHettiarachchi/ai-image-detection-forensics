@@ -1,0 +1,30 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Downloaded models, temporary files, and literature copies
+/tmp/
+*.pt
+*.pth
+*.safetensors
+/AI_Image_Detection_Research_Papers_2021-2026/**/*.pdf
+/supplemental/
+
+# Public pilot downloads, local dependencies, and detailed camera metadata
+/public_pilot/originals/
+/public_pilot/checks/
+/public_pilot/sources/
+/public_pilot/deps/
+/public_pilot/intake_manifest.csv
