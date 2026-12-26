@@ -15,7 +15,7 @@ Public reproduction starts with an **empty asset cache**. Keep the historical ve
 | [project/scale_audit/manuscript.pdf](project/scale_audit/manuscript.pdf) | Archived score-scale and native-dispatch audit, the reference for replay. |
 | [evidence/manuscript.pdf](evidence/manuscript.pdf) | Public replay of the archived audit. Its page rasters matched the preceding file. |
 | [project/raw_scatter.pdf](project/raw_scatter.pdf) | Pilot scatterplot covered by the development checksum list. |
-| [project/followup/paired.pdf](project/followup/paired.pdf) | Figure 1 for the 11-file comparison. The build regenerates this plot. |
+| [project/followup/paired.pdf](project/followup/paired.pdf) | Archived paired plot. The build regenerates it for the historical analysis. |
 
 ## Result and verification status
 
@@ -39,7 +39,7 @@ Public reproduction starts with an **empty asset cache**. Keep the historical ve
 5. compare.py performed 381 equality checks. They cover 15 parent files, 30 RGB arrays, 30 crops, 44 normalized input tensors independently reconstructed with NumPy, six model or code assets, 176 values covering both scales and repeat passes, 72 trace fields and eight aggregate or audit artifacts. These are checks, not independent samples. The 11 retained files comprise two FiveK, six raw.pixls.us and three RAISE files. The four FiveK exclusions stayed excluded.
 6. The original public command rebuilds the primary table from saved scores after checking the audit predictions. We separately regenerated [the primary table](evidence/regenerated/followup/table.tex) using the fresh predictions, retaining identifiers from the frozen scores. The table, summary and tolerance counts matched byte for byte. The [category comparison](evidence/categories.csv) and [maximum errors](evidence/metrics.json) show no divergence. The fresh pairs CSV also matched the previous audit byte for byte. The unchanged frozen score CSV SHA-256 is 3d5df90aa0301b55fc685ac89a904f4f59ea23409287b19189efc6c00133b492.
 7. claims.py and the original verification programs check the pilot, medians, source omissions, primary and exploratory counts, all 44 predictions and repeats, precision comparison, and all 24 native records. For CNNDetection on pix1341 the logit moved from −21.604244 to −24.171503 while sigmoid changed by −3.825756e−10. This illustrates compression near zero on this model, without changing the locked tie rule. [Claim log](evidence/archived_claims.txt).
-8. The public-mode output and archived scale-audit paper rendered identically on all five pages using PyMuPDF default rasterization. The review edition changes the reproduction statement and clarifies scope. Its tables and plot were regenerated. It has been visually inspected page by page. The package includes source and verification data, with no RAW files, crops, model binaries or private inputs. Nothing has been published or submitted.
+8. The public-mode output and archived scale-audit paper rendered identically on all five pages using PyMuPDF default rasterization. The review edition changes the reproduction statement and clarifies scope. The build runs score_figures.py in scratch space to generate the revised paired plot and exploratory saturation panel from verified scores. It also regenerates the tables. It has been visually inspected page by page. The package includes source and verification data, with no RAW files, crops, model binaries or private inputs. Nothing has been published or submitted.
 
 ## What remains open
 

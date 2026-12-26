@@ -13,7 +13,7 @@
 \vspace{1em}
 {\LARGE\bfseries Do two image detectors respond in the same direction to RAW demosaicing?\par}
 \vspace{.6em}
-\textbf{Abstract.} We compared LibRaw AHD and VNG on 11 public photographic RAW files. Each detector saw the same centre pixels for each render. Both detectors changed numerically on every file. With the frozen tolerance of $10^{-6}$ sigmoid units, one file moved in the same direction, three moved in opposite directions and seven had at least one near-zero change. Counting every nonzero change instead produced seven agreements. A subsequent audit found that all seven ties involved CNNDetection scores near zero. One tied file had the largest absolute CNNDetection logit change.
+\textbf{Abstract.} We compared LibRaw AHD and VNG on 11 public photographic RAW files. UniversalFakeDetect and CNNDetection received matching centre crops. Both detectors changed numerically on every file. With the frozen tolerance of $10^{-6}$ sigmoid units, the detectors agreed in direction on one file, opposed each other on three and tied on seven. A tie means at least one change fell within tolerance. Counting every nonzero change instead produced seven agreements. A subsequent audit found that all seven ties involved CNNDetection scores near zero. One tied file had the largest absolute CNNDetection logit change. These counts describe score changes on these files. We evaluated no classification decisions.
 
 \section{Question and related work}
 A Bayer sensor samples one colour at each site. Demosaicing estimates the missing channels. Changing that step can alter the RGB image even when the sensor data, framing and exposure stay fixed. We ask whether two frozen detectors move together on each photograph when a developer requests VNG instead of AHD.
@@ -28,7 +28,7 @@ The separate ten-file pilot used UniversalFakeDetect alone. Six changes were pos
 
 We checked SHA-256, compared 64-bit difference hashes against prior records and earlier candidates, and reviewed paired thumbnails. No distance met the six-bit review criterion. Related scenes can escape detection. All three RAISE files share a serial tag. Operator, session and scene identifiers remain incomplete, and community submissions have limited provenance. We describe only the selected files. We have no verified count of independent capture blocks.
 
-\textbf{Development.} We checked three-colour Bayer patterns and positive camera white balance. We used rawpy 0.25.1 with LibRaw 0.21.4, camera white balance and orientation, full size, brightness 1, automatic brightness off, highlight clipping, gamma $(2.4,12.92)$, zero median passes and eight-bit sRGB. The wrapper accepted quality 3 (AHD) and 1 (VNG). The tagged dispatch code supports these paths for Bayer inputs.\footnote{LibRaw 0.21.4, \texttt{src/postprocessing/dcraw\_process.cpp}, lines 74--77 and 146--180.} In a subsequent replay we traced both routine entries in the same Windows DLL. All 22 study renders and both fixture renders entered the requested routine once and never entered the other. All RGB hashes matched their untraced references.
+\textbf{Development.} We checked three-colour Bayer patterns and positive camera white balance. We used rawpy 0.25.1 with LibRaw 0.21.4, camera white balance and orientation, full size, brightness 1, automatic brightness off, highlight clipping, gamma $(2.4,12.92)$, zero median passes and eight-bit sRGB. The wrapper accepted quality 3 (AHD) and 1 (VNG). The tagged dispatch code supports these paths for Bayer inputs.\footnote{LibRaw 0.21.4, \texttt{src/postprocessing/dcraw\_process.cpp}, lines 74--77 and 146--180.} In a subsequent replay we monitored both routine entry points in the same Windows DLL. All 22 study renders and both fixture renders entered the requested routine once and never entered the other. All RGB hashes matched their untraced references.
 
 \textbf{Detector inputs.} Each $224\times224$ centre crop survived a lossless PNG round trip byte for byte. We used the released UniversalFakeDetect (UFD) ViT-L/14 visual encoder and linear probe with CLIP normalization~\cite{P09}. CNNDetection (CNN) used the released ResNet-50 with the 0.5 blur/JPEG checkpoint, the authors' crop option and ImageNet normalization~\cite{wangcnn}. Neither path resized the image. A seeded fixture reproduced the upstream CNN network score. Both detectors returned sigmoid scores increasing toward synthetic. Repeated CPU evaluations agreed within each arm.
 
@@ -36,9 +36,9 @@ We checked SHA-256, compared 64-bit difference hashes against prior records and 
 \newpage
 \section{Results}
 \begin{center}
-\includegraphics[width=.97\linewidth]{project/followup/paired.pdf}
+\includegraphics[width=.97\linewidth]{paired_review.pdf}
 \end{center}
-{\small\textbf{Figure 1.} Scores for each file, grouped by FiveK, raw.pixls.us and RAISE. CNN uses a logarithmic axis to reveal scores close to zero. Distances across panels are incomparable. Overlapping symbols indicate small changes.}
+{\small\textbf{Figure 1.} Scores for each file, grouped by FiveK, raw.pixls.us and RAISE. CNN uses a logarithmic axis to reveal scores close to zero. Distances across panels are incomparable. Overlap alone cannot identify ties. A file counts as tied if either absolute sigmoid change is at most $10^{-6}$.}
 
 \begin{center}
 \resizebox{\linewidth}{!}{\begin{tabular}{@{}lrrrrrrrr@{}}
@@ -72,18 +72,23 @@ File & $\Delta z$ & $\Delta s$ & $\Delta z$ & $\Delta s$ & tail\\
 \end{center}
 {\small\textbf{Table 2.} VNG minus AHD. Tail indicates both CNN scores within 0.001 of a sigmoid endpoint. This post hoc description leaves the locked rule unchanged. Compare changes within each detector and scale only.}
 
+\begin{center}
+\includegraphics[width=.98\linewidth]{saturation.pdf}
+\end{center}
+{\small\textbf{Figure 2.} Exploratory CNNDetection changes. Circles mark lower-tail pairs and triangles the other two. Points at or below the dashed $10^{-6}$ line force a tie under the locked rule, regardless of logit movement.}
+
 \textbf{Compression near zero.} The sigmoid slope $s(1-s)$ shrinks near either endpoint. Nine CNN pairs were in the lower tail, including all seven with $|\Delta s|\leq 10^{-6}$. Two lower-tail pairs still cleared the tolerance. On pix1341, CNN logits moved from $-21.604$ to $-24.172$, the largest absolute CNN logit change. The sigmoid difference was only $-3.83\times10^{-10}$. On pix2996, the near-zero scores coincided with the smallest CNN logit change. Across the seven tied CNN pairs the median absolute logit change was 0.516, compared with 0.846 on the other four.
 
 \textbf{Precision check.} Recomputing sigmoid in double precision from the captured logits preserved every change direction and tolerance classification. The largest relative discrepancy in a CNN sigmoid difference was below $0.00011\%$. This checks final sigmoid evaluation, leaving upstream float32 arithmetic untested. The single UFD change within tolerance also involved small logit movement on its own scale. A shared tolerance cannot establish equivalent practical sensitivity, and logits have model-specific scales too.
 \newpage
 \section{Interpretation and boundaries}
-In these 11 files, both configurations changed numerically across all three sources. Directional agreement above the specified tolerance occurred once. This contrast is sensitive to the tie rule and to corpus composition. The two largest absolute CNN changes involved one physical-device proxy. With only three photographs from that camera we cannot separate a device effect from scene content.
+In these 11 files, both configurations changed numerically across all three sources. Directional agreement above the specified tolerance occurred once. This contrast is sensitive to the tie rule and to corpus composition. The two largest absolute CNN sigmoid changes came from RAISE. Three files share a camera serial tag there. These observations cannot separate device effects from scene content.
 
 A fixed crop controls spatial support between detectors but samples little of each photograph. Quantization, colour conversion and clipping can interact with interpolation. We cannot attribute the response to a particular learned feature. The comparison supplies no evidence about native JPEG rendering, generator attribution or the factual truth of a scene.
 
-\textbf{Separate detection benchmark.} We verified access to selected public synthetic file prefixes. The audit lacked a disjoint, documented genuine calibration and evaluation frame and complete modern generator version evidence. We scored no synthetic images. There is no operating threshold, false-positive rate, recall or accuracy estimate.
+We scored only photographs. There is no operating threshold, false-positive rate, recall or accuracy estimate.
 
-\textbf{Reproduction.} Cached replay passed. The first public run stopped during rendering. A restart with empty image and weight caches passed on the same Windows host in a new CPython 3.11 environment. The 15 RAW files, six model and code assets, 30 RGB renders and 30 crops matched their archived hashes. Both models reproduced every logit and sigmoid score exactly. All 24 traces matched. A separate calculation from the fresh scores reproduced Table~1 without a category change. No second host was available. The lock has no independent timestamp certification.
+\textbf{Reproduction.} Cached replay passed. The first public run stopped during rendering. We restarted in a separate workspace with empty image and weight caches, reusing the same CPython 3.11 environment and Windows host. All 381 checks passed. The 15 RAW files, six model and code assets, 30 RGB renders and 30 crops matched their archived hashes. Both models reproduced every logit and sigmoid score exactly. All 24 traces matched. A separate calculation from the fresh scores reproduced Table~1 without a category change. No second host was available. The lock has no independent timestamp certification.
 
 \begingroup
 \small

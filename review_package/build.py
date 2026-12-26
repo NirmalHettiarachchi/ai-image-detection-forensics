@@ -13,6 +13,7 @@ with tempfile.TemporaryDirectory(prefix='review_',dir=base) as tmp:
         subprocess.run([sys.executable,s],cwd=p,check=True,env=env)
     for n in ['followup/summary.csv','followup/table.tex','scale_audit/table.tex','scale_audit/summary.csv','scale_audit/diagnostics.csv']:
         assert (p/n).read_bytes()==(base/'project'/n).read_bytes(),n
+    subprocess.run([sys.executable,str(base/'score_figures.py')],cwd=work,check=True,env=env)
     shutil.copyfile('manuscript.tex',work/'manuscript.tex')
     tex=['pdflatex','-interaction=nonstopmode','-halt-on-error','manuscript.tex']
     for cmd in [tex,['bibtex','manuscript'],tex,tex]:
