@@ -1,0 +1,3 @@
+ec4f584d723c3d47b489e3e38c0315d2677e442b4e9be1801fdbc135fde090fb  perturbation_protocol.md
+2cf1aad1ddbdf4a5fec5cf34ddb281d1d139aa173a0267844df3314bbf861139  perturb.py
+recorded before scoring 2026-12-26T06:22:46.887470+00:00

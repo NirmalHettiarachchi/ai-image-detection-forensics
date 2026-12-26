@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "passed": 11,
+    "failed": 0,
+    "blocked": 0,
+    "checks": 176
+  },
+  "comparison": "exact equality",
+  "files": [
+    {
+      "file": "a0100-AlexWed07-9691.dng",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 11.6
+    },
+    {
+      "file": "a0600-2004-07-29 21-13-02 CRW_3421.dng",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 9.1
+    },
+    {
+      "file": "pix804.nef",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 8.3
+    },
+    {
+      "file": "pix824.nef",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "agreement",
+      "seconds": 7.1
+    },
+    {
+      "file": "pix924.nef",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "opposition",
+      "seconds": 8.6
+    },
+    {
+      "file": "pix1341.nef",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 10.2
+    },
+    {
+      "file": "pix2161.nef",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 7.9
+    },
+    {
+      "file": "pix2996.nef",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 4.9
+    },
+    {
+      "file": "r001d260dt.NEF",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "opposition",
+      "seconds": 9.6
+    },
+    {
+      "file": "r002fc3e2t.NEF",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "opposition",
+      "seconds": 10.6
+    },
+    {
+      "file": "r00444b95t.NEF",
+      "status": "passed",
+      "checks": 16,
+      "differences": [],
+      "first_difference": null,
+      "category": "numerical tie",
+      "seconds": 8.3
+    }
+  ]
+}

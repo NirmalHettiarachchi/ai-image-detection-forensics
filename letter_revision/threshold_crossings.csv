@@ -1,0 +1,23 @@
+detector,file,cutoff,rule,AHD,VNG,AHD_above,VNG_above,crossed,direction
+UFD,a0100-AlexWed07-9691.dng,0.5,sigmoid > 0.5 is above,0.0870925635099411,0.23503734171390533,False,False,False,none
+UFD,a0600-2004-07-29 21-13-02 CRW_3421.dng,0.5,sigmoid > 0.5 is above,0.5299385786056519,0.20939448475837708,True,False,True,down
+UFD,pix804.nef,0.5,sigmoid > 0.5 is above,0.001655998406931758,0.0003207881236448884,False,False,False,none
+UFD,pix824.nef,0.5,sigmoid > 0.5 is above,0.6673502326011658,0.6660199761390686,True,True,False,none
+UFD,pix924.nef,0.5,sigmoid > 0.5 is above,2.386676897003781e-05,0.0011619443539530039,False,False,False,none
+UFD,pix1341.nef,0.5,sigmoid > 0.5 is above,0.9744069576263428,0.9722169637680054,True,True,False,none
+UFD,pix2161.nef,0.5,sigmoid > 0.5 is above,8.723606151761487e-05,8.734035509405658e-05,False,False,False,none
+UFD,pix2996.nef,0.5,sigmoid > 0.5 is above,0.3186967968940735,0.05744742974638939,False,False,False,none
+UFD,r001d260dt.NEF,0.5,sigmoid > 0.5 is above,0.640990138053894,0.6756566762924194,True,True,False,none
+UFD,r002fc3e2t.NEF,0.5,sigmoid > 0.5 is above,0.9240860939025879,0.5985044240951538,True,True,False,none
+UFD,r00444b95t.NEF,0.5,sigmoid > 0.5 is above,0.3602183759212494,0.48630717396736145,False,False,False,none
+CNN,a0100-AlexWed07-9691.dng,0.5,sigmoid > 0.5 is above,8.402407658536504e-09,1.3486633143600102e-08,False,False,False,none
+CNN,a0600-2004-07-29 21-13-02 CRW_3421.dng,0.5,sigmoid > 0.5 is above,3.008799609460766e-08,2.5790271251935337e-08,False,False,False,none
+CNN,pix804.nef,0.5,sigmoid > 0.5 is above,3.6656252035485726e-13,1.2039926889674535e-13,False,False,False,none
+CNN,pix824.nef,0.5,sigmoid > 0.5 is above,0.0006548888050019741,0.0005555709940381348,False,False,False,none
+CNN,pix924.nef,0.5,sigmoid > 0.5 is above,3.3310021535726264e-05,2.0694820705102757e-05,False,False,False,none
+CNN,pix1341.nef,0.5,sigmoid > 0.5 is above,4.143772824871661e-10,3.180164465099722e-11,False,False,False,none
+CNN,pix2161.nef,0.5,sigmoid > 0.5 is above,4.042420869154739e-07,1.020256036099454e-06,False,False,False,none
+CNN,pix2996.nef,0.5,sigmoid > 0.5 is above,2.013745870499406e-06,2.209423882959527e-06,False,False,False,none
+CNN,r001d260dt.NEF,0.5,sigmoid > 0.5 is above,0.49432826042175293,0.0787057876586914,False,False,False,none
+CNN,r002fc3e2t.NEF,0.5,sigmoid > 0.5 is above,0.01194979902356863,0.03923781216144562,False,False,False,none
+CNN,r00444b95t.NEF,0.5,sigmoid > 0.5 is above,3.292892714057416e-08,5.5144628419157016e-08,False,False,False,none

@@ -1,0 +1,12 @@
+{
+ "passed": [
+  "standard image, scores and JSON export",
+  "RAW comparison, shift, cutoff view, JSON and CSV export",
+  "wrong file type shows an error and hides the old result",
+  "no sideways scrolling at 390 px"
+ ],
+ "hosts_contacted": [
+  "127.0.0.1:8765"
+ ],
+ "console_errors": []
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>RAW Detector Inspector</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<header>
+  <h1>RAW Detector Inspector</h1>
+  <p>See what two released AI-image detectors report on a file, and how much RAW development moves their scores. Everything runs on this computer.</p>
+  <p id="status" role="status">Loading detectors…</p>
+</header>
+<main>
+  <form id="form">
+    <fieldset>
+      <legend>What are you opening?</legend>
+      <label><input type="radio" name="mode" value="standard" checked> <span><b>JPEG or PNG</b><small>Score one image as it is</small></span></label>
+      <label><input type="radio" name="mode" value="raw"> <span><b>Bayer RAW</b><small>Develop it twice, AHD and VNG, and compare</small></span></label>
+    </fieldset>
+    <label class="file">File <input type="file" id="file" required></label>
+    <label id="shiftrow" hidden><input type="checkbox" id="shift"> Also score the AHD crop moved one pixel right, as a reference</label>
+    <button id="go" disabled>Analyse</button>
+    <p id="message" role="alert"></p>
+  </form>
+  <section id="result" hidden aria-live="polite">
+    <h2 id="title"></h2>
+    <p id="summary"></p>
+    <div id="crops"></div>
+    <h3>Detector scores</h3>
+    <p class="note" id="meaning"></p>
+    <div class="scroll"><table id="scores"></table></div>
+    <div id="joint"></div>
+    <details id="cutoffbox">
+      <summary>Compare with a cutoff (optional)</summary>
+      <p class="note">A cutoff turns a score into above or below. It is separate from the tie comparison and is not calibrated for your images.</p>
+      <label>Cutoff <input type="number" id="cutoff" min="0.001" max="0.999" step="any" value="0.5"></label>
+      <button type="button" id="apply">Show</button>
+      <button type="button" id="clear" hidden>Remove</button>
+      <p id="cutoffsource"></p>
+      <div class="scroll"><table id="cutofftable"></table></div>
+    </details>
+    <details>
+      <summary>Input, crop and software details</summary>
+      <dl id="details"></dl>
+    </details>
+    <p><button type="button" data-export="json">Export JSON</button> <button type="button" data-export="csv">Export CSV</button>
+      <span class="note">Exports hold digests, settings and scores, with no image data. They include the file name.</span></p>
+  </section>
+</main>
+<script src="/app.js"></script>
+</html>
