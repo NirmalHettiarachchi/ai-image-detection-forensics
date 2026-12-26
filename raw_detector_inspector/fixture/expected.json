@@ -1,0 +1,37 @@
+{
+  "file": "pix2161.nef",
+  "sha256": "a07ee8a0b1ff7a1ad06085306ef8f9a197d95fec639994467317c56108eeb435",
+  "source": "https://raw.pixls.us/getfile.php/2161/nice/Nikon - D3000 - 12bit 12bit compressed (Lossy (type 1)) (3:2).NEF",
+  "license": "CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/",
+  "render_sha256": {
+    "AHD": "097b48af4120b8fa0719fbe58478d122ce44b8b58d567cc292aa593900f5115a",
+    "VNG": "bc73aacc3643f11489d5f27503eb9a3b2b0382e3639ba3b002ec9dd04c863703"
+  },
+  "crop_sha256": {
+    "AHD": "47579cab5d29b6e7f7f111ba07819db1ba3664f5cc91bd449c96c171385ee7da",
+    "VNG": "062978a2285fffe3913b92b4271c308a13907e0a1f11a4d18cb273765426c1d8"
+  },
+  "logit": {
+    "UFD": {
+      "AHD": -9.346805572509766,
+      "VNG": -9.345610618591309,
+      "AHD_shift": -9.279990196228027
+    },
+    "CNN": {
+      "AHD": -14.721251487731934,
+      "VNG": -13.795455932617188,
+      "AHD_shift": -15.085312843322754
+    }
+  },
+  "sigmoid": {
+    "UFD": {
+      "AHD": 8.723606151761487e-05,
+      "VNG": 8.734035509405658e-05
+    },
+    "CNN": {
+      "AHD": 4.042420869154739e-07,
+      "VNG": 1.020256036099454e-06
+    }
+  },
+  "category": "numerical tie"
+}

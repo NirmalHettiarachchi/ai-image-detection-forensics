@@ -1,4 +1,4 @@
-"""python -m rdi setup | serve | analyze"""
+"""python -m rdi setup | check | serve | analyze"""
 import argparse
 import json
 import sys
@@ -16,6 +16,7 @@ def main():
     p = sub.add_parser("setup", help="download or copy the public weights and verify them")
     p.add_argument("--accept-terms", action="store_true", help="confirm you have reviewed the listed third-party terms")
     p.add_argument("--from-dir", type=Path, help="copy already downloaded files from this folder first")
+    sub.add_parser("check", help="run the bundled CC0 RAW file and compare with the archived study values")
     p = sub.add_parser("serve", help="open the browser UI on 127.0.0.1")
     p.add_argument("--port", type=int, default=8765)
     p.add_argument("--no-browser", action="store_true")
@@ -28,6 +29,9 @@ def main():
     a = parser.parse_args()
     if a.command == "setup":
         return 0 if assets.setup(a.assets, a.accept_terms, a.from_dir) else 1
+    if a.command == "check":
+        from .check import run
+        return run(a.assets)
     if a.command == "serve":
         from .server import HOST, Server
         try:

@@ -45,11 +45,14 @@ Kept, because the study's checks or records use them:
 - `manuscript_draft.pdf` and `.tex` (checked by `scale_audit/audit.sha256`), `followup/pilot_archive/`, `scale_audit/`, `review_package/` and `raw_detector_review_revised.zip`
 - `tmp/f2` (RAW files, crops, replay), `tmp/raw_audit`, `tmp/scale_tools`, `tmp/letter_metadata` and `tmp/repro26`
 
+## 7. Responded to outside feedback
+Added `python -m rdi check` with a bundled CC0 RAW file, so reviewers can test the app without finding study photographs. The letter package now names the software ZIP, its digest and the commands. Wu et al. is cited in the CVF version only.
+
 ## Not changed
 The original letter and its PDF (now only in its ZIP), frozen inputs, original scores and locked protocol. Nothing was committed, submitted or published.
 
 ## Open items for the author
-1. Wu et al. page numbers: 42997-43007 (used, as requested) or 42684-42694 (Crossref).
+1. Open the Wu et al. PDF once to confirm its pages (42997-43007, CVF version). See `letter_revision/audit_notes.md`.
 2. Confirm the AI-use acknowledgment.
 3. Confirm that noncommercial and research-only terms fit the Omobio affiliation.
 4. Independent photographs are needed before any general claim.

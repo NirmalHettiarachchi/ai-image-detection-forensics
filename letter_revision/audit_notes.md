@@ -2,7 +2,7 @@
 
 ## Needs the author's check
 
-1. **Wu et al. page numbers conflict.** The letter uses pp. 42997-43007, as instructed. Crossref's record for DOI 10.1109/CVPR54509.2026.04007 gives pp. 42684-42694. The DOI itself resolves to the right title and authors. CVF open-access and IEEE page numbers can differ, which may explain the gap, but the CVF site refused automated access (HTTP 403), so 42997-43007 is unconfirmed. Open the CVF page and compare. If you cite the IEEE version with its DOI, use Crossref's pages.
+1. **Wu et al. (resolved).** The letter cites one version, the CVF open-access PDF that the project read, with its pages (42997-43007) and direct link. The IEEE edition is paginated separately: Crossref lists pp. 42684-42694 for DOI 10.1109/CVPR54509.2026.04007. The DOI is left out so the two are not mixed. The CVF site blocks automated access, so the page range was confirmed through a search index of that site, not by opening the PDF. A quick look is still worthwhile.
 2. **Wu et al. locators** (Sec. 3.1, Table 5, supplementary Table 7, 13 options) come from the project's earlier reading. They could not be reopened today for the same reason.
 3. **Acknowledgment.** It names OpenAI Codex (from the earlier version) and Anthropic Claude Code (this revision). Confirm the extent of use and add any other tools.
 4. **Affiliation and rights.** Confirm the Omobio (Pvt) Ltd affiliation. The FiveK and RAISE terms and the CNNDetection licence are limited to noncommercial or research use.

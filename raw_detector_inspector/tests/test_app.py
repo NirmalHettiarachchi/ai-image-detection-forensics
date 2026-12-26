@@ -89,6 +89,28 @@ class Rules(unittest.TestCase):
         self.assertIsNone(im.pixel_difference(a, a)["psnr_db"])
 
 
+class Check(unittest.TestCase):
+    def test_verdicts(self):
+        import copy
+        from rdi.check import FIXTURE, compare
+        e = json.loads((FIXTURE / "expected.json").read_text())
+        self.assertEqual(im.sha((FIXTURE / e["file"]).read_bytes()), e["sha256"])
+        scores = {k: {a: dict(logit=z, sigmoid=e["sigmoid"][k].get(a)) for a, z in v.items()} for k, v in e["logit"].items()}
+        good = dict(input=dict(sha256=e["sha256"]), rendering=dict(render_sha256=e["render_sha256"]), crop=dict(sha256=e["crop_sha256"]),
+                    detectors={k: dict(scores=v) for k, v in scores.items()}, joint_comparison=dict(category=e["category"]))
+        self.assertEqual(compare(good, e)[0], "EXACT")
+        for change, verdict in ((1e-4, "CLOSE"), (.01, "DIFFERENT")):
+            r = copy.deepcopy(good)
+            r["detectors"]["CNN"]["scores"]["VNG"]["logit"] += change
+            self.assertEqual(compare(r, e)[0], verdict)
+        r = copy.deepcopy(good)
+        r["crop"]["sha256"] = dict(r["crop"]["sha256"], VNG="0")
+        self.assertEqual(compare(r, e)[0], "DIFFERENT")
+        r = copy.deepcopy(good)
+        r["detectors"]["CNN"] = dict(error="missing")
+        self.assertEqual(compare(r, e)[0], "DIFFERENT")
+
+
 class Assets(unittest.TestCase):
     def test_missing_and_corrupt(self):
         with tempfile.TemporaryDirectory() as d:

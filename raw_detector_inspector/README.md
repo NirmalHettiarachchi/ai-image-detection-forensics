@@ -16,6 +16,20 @@ python -m venv .venv
 
 Setup downloads 1.2 GB of public weights from their publishers and checks each file's SHA-256. Run it without `--accept-terms` first to read the terms. The CNNDetection checkpoint comes from a repository licensed CC BY-NC-SA 4.0, which excludes commercial use. If you already have the files, add `--from-dir FOLDER`. They must be named `clip.pt`, `head.pth`, `model.py` and `cnn.pth`.
 
+## Check the installation
+
+```powershell
+.\.venv\Scripts\python.exe -m rdi check
+```
+
+This runs both real models on one bundled study photograph and compares each stage with the archived values: file, renders, crops, logits, scores and tie category. It takes under a minute and needs no other files. It ends in one of three ways:
+
+- **EXACT**: everything is identical, as on the study computer.
+- **CLOSE**: renders and crops are identical and every logit is within 0.001. Small differences like this can come from a different processor.
+- **DIFFERENT**: the output names the first stage that differs.
+
+The photograph is raw.pixls.us item 2161 (Nikon D3000), released under CC0.
+
 ## Launch
 
 ```powershell
@@ -61,6 +75,6 @@ Exports contain the file name and digest, mode, versions, checkpoint digests, cr
 
 This takes a few seconds and needs no weights. It uses stub detectors and a constructed Bayer file (random values, not a photograph).
 
-`tests/verify_research.py` sends the study's RAW files through a running server and compares every digest and score with the archive. The RAW files are not included, because some have restrictive terms. Their URLs and digests are in `source_manifest.csv` in the letter package. `tests/browser_check.py` drives the UI in Chrome and needs Playwright.
+`tests/verify_research.py` sends the study's RAW files through a running server and compares every digest and score with the archive. Only the CC0 fixture is included, because some of the others have restrictive terms. Their URLs and digests are in `source_manifest.csv` in the letter package. `tests/browser_check.py` drives the UI in Chrome and needs Playwright.
 
 [verification/VERIFICATION.md](verification/VERIFICATION.md) lists what was tested and what was not.

@@ -18,7 +18,9 @@ The result cuts both ways. The demosaicing effect is about the size of a trivial
 
 **4. Does the letter lead with the main finding?** It has been rewritten around the controlled comparison, logit changes and cutoff crossing, with a new title. The original count (1 agreement, 3 oppositions, 7 ties) is unchanged and visible in the results and in Table I. The text explains that all seven ties come from CNNDetection scores near zero. Internal phrases such as "local freeze" are gone.
 
-**5. References.** Checked and corrected. One conflict remains for the author: Wu et al.'s page numbers. See `audit_notes.md`.
+**5. References.** Checked and corrected. Wu et al. is cited in one version throughout, the CVF open-access PDF, with its page range and direct link. See `audit_notes.md`.
+
+**6. Can the software claim be checked?** The app is a separate file, `raw_detector_inspector.zip`. One command, `python -m rdi check`, runs both real models on a bundled CC0 study photograph and compares every stage with the archived values. Setup and launch commands are in `README.md`.
 
 ## What the revision establishes
 
