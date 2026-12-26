@@ -30,10 +30,6 @@ def asset(stage,p,h):
 manifest=read(F/'manifest.csv')
 for r in manifest:asset('parent',B/r['file'],r['sha256'])
 check()
-for k,path in [('cnn',B),('ufd',root/'tmp')]:
-    for name,(url,h) in json.loads((F/'verification.json').read_text())[k].items():
-        asset('model assets',path/name,h)
-check()
 from PIL import Image
 screens={r['file']:r for r in read(B/'screen.csv')}
 for arm in ('AHD','VNG'):
@@ -45,6 +41,25 @@ for arm in ('AHD','VNG'):
         with Image.open(B/(Path(name).stem+arm+'.png')) as im:
             assert im.mode=='RGB' and im.size==(224,224)
             compare('crop',k,r[arm+'_crop'],hashlib.sha256(im.tobytes()).hexdigest())
+check()
+import numpy as np
+# Independent float32 RGB-to-normalized-tensor check, including channel order.
+for r in read(F/'scores.csv'):
+    for arm in ('AHD','VNG'):
+        with Image.open(B/(Path(r['file']).stem+arm+'.png')) as im:
+            rgb=np.asarray(im,dtype=np.float32)/np.float32(255)
+        for m,mu,sigma in [('CNN',[.485,.456,.406],[.229,.224,.225]),
+                           ('UFD',[.48145466,.4578275,.40821073],[.26862954,.26130258,.27577711])]:
+            x=(rgb-np.float32(mu))/np.float32(sigma)
+            compare('tensor',r['file']+' '+m+' '+arm,r[m+'_'+arm+'_tensor'],
+                    hashlib.sha256(x.transpose(2,0,1)[None].tobytes()).hexdigest())
+check()
+if '--inputs-only' in sys.argv:
+    print('Parent, render, crop and model inputs verified',len(C))
+    sys.exit(0)
+for k,path in [('cnn',B),('ufd',root/'tmp')]:
+    for name,(url,h) in json.loads((F/'verification.json').read_text())[k].items():
+        asset('model assets',path/name,h)
 check()
 sys.path.insert(0,str(F))
 from analyze import detectors,direction

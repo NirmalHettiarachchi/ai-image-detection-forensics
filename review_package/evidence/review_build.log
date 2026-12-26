@@ -1,0 +1,390 @@
+pilot archive, lock, paired scores and summaries verified
+Pilot, locked counts, saturation, precision and exploratory checks passed.
+Archive: 15 candidates, 11 included, 44 predictions checked in both passes, 24 native render records.
+CNN pix1341 -21.604244232177734 -24.1715030670166 -2.567258834838867 -3.825756378361689e-10
+Frozen directions {'subset': 'all', 'n': 11, 'UFD_median': -0.001330256462097168, 'UFD_abs': 0.03466653823852539, 'CNN_median': -2.461632514581119e-13, 'CNN_abs': 1.9567801246012095e-07, 'both_up': 0, 'both_down': 1, 'opposite': 3, 'tie': 7, 'agree': 0.09090909090909091}
+UFD all 11 1 -0.005986452102661133 1.1695804595947266 -0.001330256462097168 0.03466653823852539 0.0011949539184570312 3.8865017890930176 2.5787444230218886e-05 14334
+UFD within 1 1 0.0011949539184570312 0.0011949539184570312 1.0429357644170523e-07 1.0429357644170523e-07 0.0011949539184570312 0.0011949539184570312 2.5787444230218886e-05 14334
+UFD above 10 0 -0.04517066478729248 1.3090287148952484 -0.0013327333726920187 0.08037766814231873 0.005986452102661133 3.8865017890930176 2.1150663062394052e-05 22318
+CNN all 11 9 -0.1541290283203125 0.5156078338623047 -2.461632514581119e-13 1.9567801246012095e-07 0.09273529052734375 2.567258834838867 1.0320090983924661e-06 860601
+CNN within 7 7 0.09273529052734375 0.5156078338623047 5.084225485063598e-09 5.084225485063598e-09 0.09273529052734375 2.567258834838867 1.0320090983924661e-06 860601
+CNN above 4 2 -0.3202779293060303 0.846460223197937 -5.59665058972314e-05 0.013693665474420413 0.16456842422485352 2.437374882400036 4.337606173056262e-08 1706267
+Verified 44 predictions, both repeat scales and all 24 instrumented renders.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+) (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty))) (project/raw_stats.tex)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def)
+No file manuscript.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg))
+
+LaTeX Warning: Citation `wu' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P29' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P11' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P20' on page 1 undefined on input line 21.
+
+[1{C:/Users/USER/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+LaTeX Warning: Citation `five' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `raise' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `P09' on page 2 undefined on input line 33.
+
+
+LaTeX Warning: Citation `wangcnn' on page 2 undefined on input line 33.
+
+[2] (project/followup/table.tex) [3 <./project/followup/paired.pdf>]
+(project/scale_audit/table.tex) [4]
+No file manuscript.bbl.
+[5] (manuscript.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+Package rerunfilecheck Warning: File `manuscript.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ ) <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecb
+x1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi
+600\ectt0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ecrm0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecrm0600.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\ecrm0800.pk> <C:/Users/USER\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:/Users/USER\AppData\Local\MiK
+TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:/Users/USER\AppData\Lo
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:/Users/USER\App
+Data\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:/Users/USER
+mal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk><C:/Use
+rs/nirmal/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.p
+fb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/c
+m/cmr10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
+msfonts/cm/cmr7.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmr8.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/USER/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/USER/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on manuscript.pdf (5 pages, 197502 bytes).
+Transcript written on manuscript.log.
+python : pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+At line:2 char:363
++ ... _v81l7w0a"; python review_package/build.py > "$work/build_final.txt"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (pdflatex: major...MiKTeX updates.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+This is BibTeX, Version 0.99e (MiKTeX 25.12)
+The top-level auxiliary file: manuscript.aux
+The style file: plain.bst
+Database file #1: project/references.bib
+Database file #2: project/raw_references.bib
+Database file #3: project/followup/cnn.bib
+bibtex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+) (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty))) (project/raw_stats.tex)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def) (manuscript.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg)) (manuscript.out) (manuscript.out)
+
+LaTeX Warning: Citation `wu' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P29' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P11' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P20' on page 1 undefined on input line 21.
+
+[1{C:/Users/USER/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+LaTeX Warning: Citation `five' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `raise' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `P09' on page 2 undefined on input line 33.
+
+
+LaTeX Warning: Citation `wangcnn' on page 2 undefined on input line 33.
+
+[2] (project/followup/table.tex) [3 <./project/followup/paired.pdf>]
+(project/scale_audit/table.tex) [4] (manuscript.bbl) [5] (manuscript.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ect
+i1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi
+600\ecbx1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ectt0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecrm0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\ecrm0600.pk> <C:/Users/USER\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:/Users/USER\AppData\Local\MiK
+TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:/Users/USER\AppData\Lo
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:/Users/USER\App
+Data\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:/Users/USER
+mal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Us
+ers\nirmal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk>
+<C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
+mmi10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmr10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmr7.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/USER/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/USER/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/USER/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on manuscript.pdf (5 pages, 214456 bytes).
+Transcript written on manuscript.log.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+) (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty))) (project/raw_stats.tex)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def) (manuscript.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg)) (manuscript.out) (manuscript.out) [1{C:/Users/USER/AppData/Local/MiKTeX
+/fonts/map/pdftex/pdftex.map}] [2] (project/followup/table.tex) [3 <./project/f
+ollowup/paired.pdf>] (project/scale_audit/table.tex) [4] (manuscript.bbl)
+[5] (manuscript.aux) ) <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jk
+nappen/ec/dpi600\ecti1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/lj
+four/jknappen/ec/dpi600\ecbx1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\font
+s/pk/ljfour/jknappen/ec/dpi600\ectt0900.pk> <C:/Users/USER\AppData\Local\MiKT
+eX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:/Users/USER\AppData\Loc
+al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0600.pk> <C:/Users/USER\AppD
+ata\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:/Users/USER
+al\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Use
+rs\nirmal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> 
+<C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx10
+95.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600
+\ecbx1728.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi600\ecrm1000.pk><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmmi10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fo
+nts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/USER/AppData/Local/Programs/
+MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/USER/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/USER/AppData
+/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/USER
+al/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/U
+sers/nirmal/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+pfb>
+Output written on manuscript.pdf (5 pages, 215535 bytes).
+Transcript written on manuscript.log.
+Review PDF SHA-256 22ed1de3c9a688f87755a9f355056698eb6fca3357227bb074e96c33f94d1142

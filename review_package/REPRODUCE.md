@@ -1,6 +1,6 @@
 # Local reviewer instructions
 
-Use the package root as the working directory. Keep a clean copy of this folder for hash verification. All research is local. No credentials, user photographs or paid access are needed. Do not redistribute downloaded images or checkpoints with the review ZIP.
+Run `python integrity.py` first from the extracted package root. Keep that copy unchanged. The current paper is [manuscript.pdf](manuscript.pdf), with [matching source](manuscript.tex). See the [PDF guide](README.md) for historical files. No credentials, user photographs or paid access are needed. Do not redistribute downloaded images or checkpoints with the review ZIP.
 
 ## Contents and provenance
 
@@ -21,10 +21,9 @@ $env:PYTHONNOUSERSITE='1'
 python -m pip install -r project/followup/clean_requirements.txt frida==17.2.17
 python -m pip check
 python claims.py
-python build.py
 ~~~
 
-build.py rebuilds the revised PDF in the package root using the archived numbers, regenerating tables and the paired plot inside a disposable workspace. A new PDF can differ at byte level due to TeX metadata. Compare rendered pages and tables. Building does not establish reacquisition.
+Only if you need to rebuild, run `python build.py` in a working copy. This replaces the root PDF using the archived numbers, regenerating tables and the paired plot inside a disposable workspace. A new PDF can differ at byte level due to TeX metadata. Compare rendered pages and tables. Building does not establish reacquisition. The public command below rebuilds the historical audit manuscript in a run folder and leaves the current paper untouched.
 
 ## Public replay
 

@@ -1,0 +1,30 @@
+pilot archive, lock, paired scores and summaries verified
+Run folder tmp\scale_lt5y4vfq
+a0200-KE_-2669.dng 4922554
+a0100-AlexWed07-9691.dng 7922830
+a0600-2004-07-29 21-13-02 CRW_3421.dng 5595304
+pix804.nef 8703357
+a0700-IMG_2879.dng 14107222
+pix924.nef 14662949
+pix1341.nef 10269709
+pix824.nef 16106536
+pix2161.nef 8861227
+a0500-IMG_4769.dng 10831914
+pix2996.nef 10016512
+r001d260dt.NEF 21074508
+r002fc3e2t.NEF 22603591
+r00444b95t.NEF 20797146
+a0800-IMG_3392.dng 13894982
+a0100-AlexWed07-9691.dng pass
+a0200-KE_-2669.dng pass
+a0600-2004-07-29 21-13-02 CRW_3421.dng pass
+a0700-IMG_2879.dng pass
+a0800-IMG_3392.dng pass
+a0500-IMG_4769.dng pass
+pix804.nef pass
+pix824.nef pass
+pix924.nef pass
+pix1341.nef pass
+pix2161.nef pass
+pix2996.nef pass
+r001d260dt.NEF pass

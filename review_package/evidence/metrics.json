@@ -1,0 +1,11 @@
+{
+  "UFD_z_max_abs_error": 0.0,
+  "UFD_s_max_abs_error": 0.0,
+  "CNN_z_max_abs_error": 0.0,
+  "CNN_s_max_abs_error": 0.0,
+  "changed_categories": 0,
+  "both_up": 0,
+  "both_down": 1,
+  "opposite": 3,
+  "tie": 7
+}

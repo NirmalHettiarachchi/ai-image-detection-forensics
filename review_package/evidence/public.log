@@ -1,0 +1,536 @@
+pilot archive, lock, paired scores and summaries verified
+Run folder tmp\scale_v81l7w0a
+a0200-KE_-2669.dng 4922554
+a0100-AlexWed07-9691.dng 7922830
+a0600-2004-07-29 21-13-02 CRW_3421.dng 5595304
+pix804.nef 8703357
+pix824.nef 16106536
+pix924.nef 14662949
+pix1341.nef 10269709
+pix2161.nef 8861227
+a0700-IMG_2879.dng 14107222
+pix2996.nef 10016512
+r001d260dt.NEF 21074508
+a0800-IMG_3392.dng 13894982
+r00444b95t.NEF 20797146
+a0500-IMG_4769.dng 10831914
+r002fc3e2t.NEF 22603591
+a0100-AlexWed07-9691.dng pass
+a0200-KE_-2669.dng pass
+a0600-2004-07-29 21-13-02 CRW_3421.dng pass
+a0700-IMG_2879.dng pass
+a0800-IMG_3392.dng pass
+a0500-IMG_4769.dng pass
+pix804.nef pass
+pix824.nef pass
+pix924.nef pass
+pix1341.nef pass
+pix2161.nef pass
+pix2996.nef pass
+r001d260dt.NEF pass
+r002fc3e2t.NEF pass
+r00444b95t.NEF pass
+{
+  "torch": "2.9.0+cpu",
+  "torchvision": "0.24.0+cpu",
+  "fixture": "seed121",
+  "torchvision_score": 4.523274765233509e-05,
+  "upstream": 4.523274765233509e-05,
+  "cnn": {
+    "cnn.pth": [
+      "https://dl.dropboxusercontent.com/s/2g2jagq2jn1fd0i/blur_jpg_prob0.5.pth",
+      "3533f3e58a3b82215f21197f2faf4e99b911ec42a4a6e2d7823e04d5f3fd245a"
+    ],
+    "resnet.py": [
+      "https://raw.githubusercontent.com/PeterWang512/CNNDetection/ea0b5622365e3a9cd31d1b54b6b5971131a839ab/networks/resnet.py",
+      "987a2ea7f70f80bd60fbf46d5e610fb89df91cbaa35fc887e65243e205eb8e58"
+    ],
+    "demo.py": [
+      "https://raw.githubusercontent.com/PeterWang512/CNNDetection/ea0b5622365e3a9cd31d1b54b6b5971131a839ab/demo.py",
+      "ae5aa6d4e6eb5490a31d9f2f50d5211c9be1f13392b264dc9189636b7565a1b4"
+    ]
+  },
+  "ufd": {
+    "clip.pt": [
+      "https://openaipublic.azureedge.net/clip/models/b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836/ViT-L-14.pt",
+      "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+    ],
+    "head.pth": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/pretrained_weights/fc_weights.pth",
+      "477100745713bcc957beb2b40859536859b6483fd6301b3b9293151b194c7847"
+    ],
+    "model.py": [
+      "https://raw.githubusercontent.com/WisconsinAIVision/UniversalFakeDetect/030495aea3300a8b54c0ec37ec7fe1dd7e63c619/models/clip/model.py",
+      "c071d011e92226f1ca0a6f7c5098d8d7d08eadc7d6db125a81b52fc234b1ec59"
+    ]
+  }
+}
+UFD a0100-AlexWed07-9691.dng
+UFD a0600-2004-07-29 21-13-02 CRW_3421.dng
+UFD pix804.nef
+UFD pix824.nef
+UFD pix924.nef
+UFD pix1341.nef
+UFD pix2161.nef
+UFD pix2996.nef
+UFD r001d260dt.NEF
+UFD r002fc3e2t.NEF
+UFD r00444b95t.NEF
+CNN a0100-AlexWed07-9691.dng
+CNN a0600-2004-07-29 21-13-02 CRW_3421.dng
+CNN pix804.nef
+CNN pix824.nef
+CNN pix924.nef
+CNN pix1341.nef
+CNN pix2161.nef
+CNN pix2996.nef
+CNN r001d260dt.NEF
+CNN r002fc3e2t.NEF
+CNN r00444b95t.NEF
+UFD z maximum difference from archive 0.0
+UFD s maximum difference from archive 0.0
+CNN z maximum difference from archive 0.0
+CNN s maximum difference from archive 0.0
+python : {'fixture': 'constructed mosaic only', 'libraw': (0, 21, 4), 'shape': (320, 384, 3), 'sha256': 
+'8b08fa919bb89884d9c3a59d41f8a6040b612e04fa54acdd0633d13367e3b328'}
+At line:2 char:691
++ ... ding ascii; python scale_audit/run.py public --paper > "$work/fresh.l ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({'fixture': 'co...3d13367e3b328'}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+fixture.dng ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+fixture.dng ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+a0100-AlexWed07-9691.dng ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+a0100-AlexWed07-9691.dng ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+a0600-2004-07-29 21-13-02 CRW_3421.dng ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+a0600-2004-07-29 21-13-02 CRW_3421.dng ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix804.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix804.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix824.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix824.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix924.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix924.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix1341.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix1341.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix2161.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix2161.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+pix2996.nef ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+pix2996.nef ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+r001d260dt.NEF ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+r001d260dt.NEF ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+r002fc3e2t.NEF ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+r002fc3e2t.NEF ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+r00444b95t.NEF ['?ahd_interpolate@LibRaw@@IEAAXXZ'] True
+r00444b95t.NEF ['?vng_interpolate@LibRaw@@IEAAXXZ'] True
+UFD all 11 1 -0.005986452102661133 1.1695804595947266 -0.001330256462097168 0.03466653823852539 0.0011949539184570312 3.8865017890930176 2.5787444230218886e-05 14334
+UFD within 1 1 0.0011949539184570312 0.0011949539184570312 1.0429357644170523e-07 1.0429357644170523e-07 0.0011949539184570312 0.0011949539184570312 2.5787444230218886e-05 14334
+UFD above 10 0 -0.04517066478729248 1.3090287148952484 -0.0013327333726920187 0.08037766814231873 0.005986452102661133 3.8865017890930176 2.1150663062394052e-05 22318
+CNN all 11 9 -0.1541290283203125 0.5156078338623047 -2.461632514581119e-13 1.9567801246012095e-07 0.09273529052734375 2.567258834838867 1.0320090983924661e-06 860601
+CNN within 7 7 0.09273529052734375 0.5156078338623047 5.084225485063598e-09 5.084225485063598e-09 0.09273529052734375 2.567258834838867 1.0320090983924661e-06 860601
+CNN above 4 2 -0.3202779293060303 0.846460223197937 -5.59665058972314e-05 0.013693665474420413 0.16456842422485352 2.437374882400036 4.337606173056262e-08 1706267
+Verified 44 predictions, both repeat scales and all 24 instrumented renders.
+Pilot, locked counts, saturation, precision and exploratory checks passed.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(tmp/scale_v81l7w0a/manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+) (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty))) (raw_stats.tex)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def)
+No file manuscript.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg))
+
+LaTeX Warning: Citation `wu' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P29' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P11' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P20' on page 1 undefined on input line 21.
+
+[1{C:/Users/USER/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+LaTeX Warning: Citation `five' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `raise' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `P09' on page 2 undefined on input line 33.
+
+
+LaTeX Warning: Citation `wangcnn' on page 2 undefined on input line 33.
+
+[2] (tmp/scale_v81l7w0a/followup/table.tex) [3 <./tmp/scale_v81l7w0a/followup/p
+aired.pdf>] (tmp/scale_v81l7w0a/table.tex) [4]
+No file manuscript.bbl.
+[5]
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+Package rerunfilecheck Warning: File `manuscript.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ ) <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecb
+x1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi
+600\ectt0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ecrm0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecrm0600.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\ecrm0800.pk> <C:/Users/USER\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:/Users/USER\AppData\Local\MiK
+TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:/Users/USER\AppData\Lo
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:/Users/USER\App
+Data\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:/Users/USER
+mal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk><C:/Use
+rs/nirmal/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.p
+fb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/c
+m/cmr10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
+msfonts/cm/cmr7.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/cm/cmr8.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/font
+s/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/USER/AppData/Local/Programs/M
+iKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/USER/AppData/Local/P
+rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on "F:\Detecting AI-generated images without falsely flagging re
+al photos\tmp\repro26\fresh\tmp\scale_v81l7w0a\manuscript.pdf" (5 pages, 197206
+ bytes).
+Transcript written on "F:\Detecting AI-generated images without falsely flaggin
+g real photos\tmp\repro26\fresh\tmp\scale_v81l7w0a\manuscript.log".
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+This is BibTeX, Version 0.99e (MiKTeX 25.12)
+The top-level auxiliary file: tmp/scale_v81l7w0a/manuscript.aux
+The style file: plain.bst
+Database file #1: references.bib
+Database file #2: raw_references.bib
+Database file #3: followup/cnn.bib
+bibtex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(tmp/scale_v81l7w0a/manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+) (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty))) (raw_stats.tex)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def)
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg))
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.out)
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.out)
+
+LaTeX Warning: Citation `wu' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P29' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P11' on page 1 undefined on input line 21.
+
+
+LaTeX Warning: Citation `P20' on page 1 undefined on input line 21.
+
+[1{C:/Users/USER/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
+
+LaTeX Warning: Citation `five' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `raise' on page 2 undefined on input line 27.
+
+
+LaTeX Warning: Citation `P09' on page 2 undefined on input line 33.
+
+
+LaTeX Warning: Citation `wangcnn' on page 2 undefined on input line 33.
+
+[2] (tmp/scale_v81l7w0a/followup/table.tex) [3 <./tmp/scale_v81l7w0a/followup/p
+aired.pdf>] (tmp/scale_v81l7w0a/table.tex) [4]
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.bbl) [5]
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ ) <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ect
+i1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi
+600\ecbx1000.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ectt0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecrm0900.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\ecrm0600.pk> <C:/Users/USER\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecrm0800.pk> <C:/Users/USER\AppData\Local\MiK
+TeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:/Users/USER\AppData\Lo
+cal\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:/Users/USER\App
+Data\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1095.pk> <C:/Users/USER
+mal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Us
+ers\nirmal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk>
+<C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
+mmi10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmr10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmr7.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts
+/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/USER/AppData/Local/Programs/MiKT
+eX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/USER/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/USER/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on "F:\Detecting AI-generated images without falsely flagging re
+al photos\tmp\repro26\fresh\tmp\scale_v81l7w0a\manuscript.pdf" (5 pages, 214180
+ bytes).
+Transcript written on "F:\Detecting AI-generated images without falsely flaggin
+g real photos\tmp\repro26\fresh\tmp\scale_v81l7w0a\manuscript.log".
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(tmp/scale_v81l7w0a/manuscript.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-24>
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)
+) (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.
+cfg)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.de
+f)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty)
+ (C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.st
+y)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefin
+ekeys.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.
+sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmd
+s.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.
+sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\getti
+tlestring.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.st
+y)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty)
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.
+sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcal
+c.sty)))
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfi
+lecheck.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\unique
+counter.sty))) (raw_stats.tex)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pd
+ftex.def)
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.m
+kii
+[Loading MPS to PDF converter (version 2006.09.02).]
+)
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-
+base.sty
+(C:/Users/USER\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.
+cfg))
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.out)
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.out) [1{C:/Users/USER/AppData/Local/M
+iKTeX/fonts/map/pdftex/pdftex.map}] [2] (tmp/scale_v81l7w0a/followup/table.tex)
+ [3 <./tmp/scale_v81l7w0a/followup/paired.pdf>] (tmp/scale_v81l7w0a/table.tex)
+[4]
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.bbl) [5]
+(F:\Detecting AI-generated images without falsely flagging real photos\tmp\repr
+o26\fresh\tmp\scale_v81l7w0a\manuscript.aux) ) <C:/Users/USER\AppData\Local\M
+iKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1000.pk> <C:/Users/USER\AppData\
+Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:/Users/USER\A
+ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt0900.pk> <C:/Users/USER
+irmal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\
+Users\nirmal\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0600.p
+k> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecr
+m0800.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi
+600\ecbx1440.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen
+/ec/dpi600\ecrm1095.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/ljfour/j
+knappen/ec/dpi600\ecbx1095.pk> <C:/Users/USER\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\ecbx1728.pk> <C:/Users/USER\AppData\Local\MiKTeX\fon
+ts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk><C:/Users/USER/AppData/Local/Prog
+rams/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/USER/AppData/
+Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/USER
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/User
+s/nirmal/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb>
+<C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/c
+msy10.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/public/ams
+fonts/cm/cmsy7.pfb><C:/Users/USER/AppData/Local/Programs/MiKTeX/fonts/type1/p
+ublic/amsfonts/cm/cmsy8.pfb>
+pdflatex: major issue: So far, you have not checked for MiKTeX updates.
+Output written on "F:\Detecting AI-generated images without falsely flagging re
+al photos\tmp\repro26\fresh\tmp\scale_v81l7w0a\manuscript.pdf" (5 pages, 215250
+ bytes).
+Transcript written on "F:\Detecting AI-generated images without falsely flaggin
+g real photos\tmp\repro26\fresh\tmp\scale_v81l7w0a\manuscript.log".
+Archive checks passed tmp\scale_v81l7w0a
