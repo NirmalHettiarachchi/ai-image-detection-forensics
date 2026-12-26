@@ -6,7 +6,7 @@ Start with `letter.pdf`, then `response_to_reviewer.md`. References to check by 
 
 | File | Contents |
 |---|---|
-| `letter.pdf`, `letter.tex`, `letter.bib`, `table.tex`, `settings.pdf`, `shift.pdf`, `samples.pdf` | The letter and its source |
+| `letter.pdf`, `letter.tex`, `author_details.tex`, `letter.bib`, `table.tex`, `settings.pdf`, `shift.pdf`, `samples.pdf` | The letter and its source |
 | `scores.csv`, `pairs.csv` | Original archived scores and logits, unchanged |
 | `original_protocol.md` | Plan fixed before the original scoring |
 | `perturbation_protocol.md`, `perturbation_lock.txt` | Plan for the crop shift and extra algorithms, with digests recorded before scoring |

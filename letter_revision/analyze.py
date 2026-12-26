@@ -52,6 +52,7 @@ for m in ('UFD', 'CNN'):
             rmse_shift=float(P[f, 'AHD', 1, 0]['rmse']), psnr_shift=float(P[f, 'AHD', 1, 0]['psnr']),
             dz_render=z('VNG')-z('AHD'), dz_shift=z('AHD', 1)-z('AHD'), dz_shift_VNG=z('VNG', 1)-z('VNG'),
             max_abs_unit_shift_AHD=max(abs(z('AHD', *u)-z('AHD')) for u in UNIT), median_abs_unit_shift_AHD=median(abs(z('AHD', *u)-z('AHD')) for u in UNIT),
+            range_five_positions=max(z('AHD', *u) for u in UNIT+[(0, 0)])-min(z('AHD', *u) for u in UNIT+[(0, 0)]),
             max_abs_unit_shift_VNG=max(abs(z('VNG', *u)-z('VNG')) for u in UNIT), dz_two_pixel_shift=z('AHD', 2)-z('AHD'),
             render_exceeds_shift=abs(z('VNG')-z('AHD')) > abs(z('AHD', 1)-z('AHD')),
             render_exceeds_largest_unit_shift=abs(z('VNG')-z('AHD')) > max(abs(z('AHD', *u)-z('AHD')) for u in UNIT),
@@ -64,7 +65,7 @@ for m in ('UFD', 'CNN'):
     med = lambda k: median(abs(r[k]) for r in q)
     out[m] = dict(median_abs_dz_render=med('dz_render'), max_abs_dz_render=max(abs(r['dz_render']) for r in q), median_abs_dz_shift=med('dz_shift'), max_abs_dz_shift=max(abs(r['dz_shift']) for r in q),
         median_abs_dz_shift_VNG=med('dz_shift_VNG'), median_max_unit_shift_AHD=med('max_abs_unit_shift_AHD'), median_abs_dz_two_pixel=med('dz_two_pixel_shift'),
-        median_range_seven=med('range_seven_settings'), min_range_seven=min(r['range_seven_settings'] for r in q), max_range_seven=max(r['range_seven_settings'] for r in q),
+        median_range_seven=med('range_seven_settings'), median_range_five_positions=med('range_five_positions'), min_range_seven=min(r['range_seven_settings'] for r in q), max_range_seven=max(r['range_seven_settings'] for r in q),
         render_exceeds_shift=sum(r['render_exceeds_shift'] for r in q), render_exceeds_largest_unit_shift=sum(r['render_exceeds_largest_unit_shift'] for r in q),
         spearman_rmse_dz=spearman([r['rmse_render'] for r in q], [abs(r['dz_render']) for r in q]),
         shift_crossings=[r['file'] for r in q if r['shift_crosses_half']], unit_shift_crossings=[r['file'] for r in q if r['any_unit_shift_AHD_crosses']],

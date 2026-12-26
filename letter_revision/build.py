@@ -5,7 +5,7 @@ H = Path(__file__).resolve().parent
 for s in ('analyze.py', 'figures.py'):
     subprocess.run([sys.executable, H/s], cwd=H, check=True, stdout=subprocess.DEVNULL)
 with tempfile.TemporaryDirectory() as t:
-    for n in ('letter.tex', 'letter.bib', 'table.tex', 'settings.pdf', 'shift.pdf', 'samples.pdf'): shutil.copyfile(H/n, Path(t, n))
+    for n in ('letter.tex', 'letter.bib', 'author_details.tex', 'table.tex', 'settings.pdf', 'shift.pdf', 'samples.pdf'): shutil.copyfile(H/n, Path(t, n))
     tex = ['pdflatex', '-interaction=nonstopmode', '-halt-on-error', 'letter.tex']
     for c in (tex, ['bibtex', 'letter'], tex, tex):
         p = subprocess.run(c, cwd=t, capture_output=True)

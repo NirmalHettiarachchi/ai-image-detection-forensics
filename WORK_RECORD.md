@@ -56,3 +56,16 @@ The original letter and its PDF (now only in its ZIP), frozen inputs, original s
 2. Confirm the AI-use acknowledgment.
 3. Confirm that noncommercial and research-only terms fit the Omobio affiliation.
 4. Independent photographs are needed before any general claim.
+
+## 8. Prepared for submission
+- Read the current Signal Processing Letters rules, the society's LLM policy and the EDICS list.
+- Wrote a referee-style review (`ieee_submission/PRIVATE_REVIEW.md`) and fixed the issues it could fix. The letter gained one comparison, computed from existing scores after the results were known: the logit range over five crop positions. No detector was rerun.
+- Removed the private-draft header and moved author details to `letter_revision/author_details.tex`.
+- Built `supplement.zip` and `software.zip` in `ieee_submission/`. A fresh extraction of the supplement reproduced the results.
+- **Not ready to submit.** The society does not allow mostly LLM-generated manuscripts, so the author needs to rewrite the text. The sample is small, and author details are missing. Steps are in `ieee_submission/SUBMISSION_GUIDE.md`.
+
+## 9. Moved to free venues
+- The author chose not to use IEEE because of its AI-text policy, asked for a free venue, supplied contact details and asked to drop the Omobio affiliation. Section 8's `ieee_submission/` folder was replaced by `free_submission/`.
+- Built an 8-page version in the ELCVIA template (named and anonymous) and a plain preprint. New Table 2 compares each algorithm with AHD, from existing scores.
+- The declaration of AI use now says that the idea is the author's, as the author stated, and that Claude Code proposed the seven-algorithm comparison.
+- Policies, fees and steps are in `free_submission/SUBMISSION_GUIDE.md`. Nothing was submitted.
